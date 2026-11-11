@@ -1,0 +1,784 @@
+id,school_year,age,gender,bmi,who_bmi,phq_score,depression_severity,depressiveness,suicidal,depression_diagnosis,depression_treatment,gad_score,anxiety_severity,anxiousness,anxiety_diagnosis,anxiety_treatment,epworth_score,sleepiness
+1,1,19,Male,33.33333333,Class I Obesity,9,Mild,False,False,False,False,11,Moderate,True,False,False,7,False
+2,1,18,Male,19.84126984,Normal,8,Mild,False,False,False,False,5,Mild,False,False,False,14,True
+3,1,19,Male,25.10239133,Overweight,8,Mild,False,False,False,False,6,Mild,False,False,False,6,False
+4,1,18,Female,23.73866213,Normal,19,Moderately severe,True,True,False,False,15,Severe,True,False,False,11,True
+5,1,18,Male,25.61728395,Overweight,6,Mild,False,False,False,False,14,Moderate,True,False,False,3,False
+6,1,18,Male,22.12973973,Normal,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,2,False
+7,1,18,Male,22.40878677,Normal,6,Mild,False,False,False,False,4,None-minimal,False,False,False,3,False
+8,1,19,Male,20.4824761,Normal,4,None-minimal,False,False,False,False,9,Mild,False,False,False,5,False
+9,1,20,Male,21.22788762,Normal,11,Moderate,True,False,False,False,8,Mild,False,False,False,7,False
+10,1,19,Male,24.48979592,Normal,6,Mild,False,False,False,False,4,None-minimal,False,False,False,9,False
+11,1,18,Male,23.12406059,Normal,2,None-minimal,False,False,False,False,2,None-minimal,False,False,False,4,False
+12,1,18,Female,,Not Available,8,Mild,False,False,False,False,4,None-minimal,False,False,False,7,False
+13,1,19,Male,28.73192149,Overweight,9,Mild,False,False,False,False,4,None-minimal,False,False,False,9,False
+14,1,18,Male,22.79032897,Normal,6,Mild,False,False,False,False,7,Mild,False,False,False,11,True
+15,1,18,Male,22.83737024,Normal,10,Moderate,True,False,False,False,11,Moderate,True,False,False,1,False
+16,1,18,Male,19.59183673,Normal,6,Mild,False,False,False,False,1,None-minimal,False,False,False,14,True
+17,1,18,Female,22.10028959,Normal,7,Mild,False,False,False,False,12,Moderate,True,False,False,9,False
+18,1,18,Female,24.03460984,Normal,8,Mild,False,False,False,False,8,Mild,False,False,False,1,False
+19,1,18,Male,20.83070319,Normal,8,Mild,False,False,False,False,1,None-minimal,False,False,False,0,False
+20,1,18,Male,27.33564014,Overweight,9,Mild,False,False,False,False,2,None-minimal,False,False,False,5,False
+21,1,18,Male,20.74755019,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,1,False
+22,1,18,Female,26.5625,Overweight,8,Mild,False,False,False,False,12,Moderate,True,False,False,14,True
+23,1,19,Male,26.88093499,Overweight,14,Moderate,True,True,False,False,0,None-minimal,,False,False,8,False
+24,1,19,Female,24.38652644,Normal,4,None-minimal,False,False,False,False,0,None-minimal,,False,False,4,False
+25,1,18,Male,22.75830678,Normal,0,,,False,False,False,6,Mild,False,False,False,11,True
+26,1,18,Male,23.98687034,Normal,4,None-minimal,False,False,False,False,2,None-minimal,False,False,False,4,False
+27,1,19,Male,24.77591213,Normal,6,Mild,False,False,False,False,13,Moderate,True,False,False,5,False
+28,1,18,Female,25,Normal,14,Moderate,True,True,False,True,15,Severe,True,True,True,14,True
+29,1,19,Female,20.07733492,Normal,2,None-minimal,False,False,False,False,1,None-minimal,False,False,False,4,False
+30,1,18,Female,21.60493827,Normal,2,None-minimal,False,False,False,False,0,None-minimal,False,False,False,,
+31,1,20,Female,28.44444444,Overweight,15,Moderately severe,True,True,True,True,12,Moderate,True,True,True,8,False
+32,1,18,Male,41.03826819,Class III Obesity,1,None-minimal,False,False,False,False,0,None-minimal,False,False,False,1,False
+33,1,18,Male,24.21229339,Normal,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,4,False
+34,1,19,Female,21.41094498,Normal,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,1,False
+35,1,21,Male,29.32098765,Overweight,4,None-minimal,False,False,False,True,0,None-minimal,False,True,True,2,False
+36,1,18,Male,23.24380165,Normal,7,Mild,False,False,False,False,3,None-minimal,False,False,False,7,False
+37,1,18,Male,28.247696,Overweight,1,None-minimal,False,False,False,False,0,None-minimal,False,False,False,4,False
+38,1,18,Male,22.28259211,Normal,9,Mild,False,False,False,False,3,None-minimal,False,False,False,3,False
+39,1,19,Male,22.85714286,Normal,4,None-minimal,False,False,False,False,1,None-minimal,False,False,False,2,False
+40,1,18,Male,20.57142857,Normal,0,,True,True,False,False,7,Mild,False,False,False,0,False
+41,1,19,Male,22.67995241,Normal,2,None-minimal,False,False,False,False,3,None-minimal,False,False,False,6,False
+42,1,18,Male,23.52941176,Normal,2,None-minimal,False,False,False,False,8,Mild,False,False,False,11,True
+43,1,19,Female,27.51338489,Overweight,9,Mild,False,False,False,False,5,Mild,False,False,False,2,False
+44,1,19,Male,23.51020408,Normal,6,Mild,False,False,False,False,17,Severe,True,False,False,2,False
+45,1,18,Female,23.30668005,Normal,13,Moderate,True,False,False,False,7,Mild,False,False,False,4,False
+46,1,18,Female,21.77843524,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,13,True
+47,1,19,Female,21.77384236,Normal,12,Moderate,True,False,True,False,9,Mild,False,True,False,3,False
+48,1,18,Male,23.30668005,Normal,4,None-minimal,False,False,False,False,2,None-minimal,False,False,False,3,False
+49,1,18,Female,18.75,Normal,5,Mild,False,False,False,False,4,None-minimal,False,False,False,5,False
+50,1,18,Female,19.43634597,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,2,False
+51,1,20,Female,,Not Available,6,Mild,False,False,False,False,4,None-minimal,False,False,False,7,False
+52,1,18,Male,20.66115702,Normal,2,None-minimal,False,False,False,False,3,None-minimal,False,False,False,7,False
+53,1,18,Female,19.10009183,Normal,8,Mild,False,False,False,True,13,Moderate,True,False,False,13,True
+54,1,18,Female,22.43230252,Normal,7,Mild,True,True,False,False,6,Mild,False,False,False,9,False
+55,1,18,Female,21.77384236,Normal,6,Mild,False,False,False,False,5,Mild,False,False,False,11,True
+56,1,19,Female,28.398718,Overweight,12,Moderate,True,False,True,False,11,Moderate,True,False,False,8,False
+57,1,19,Male,18.25310979,Underweight,4,None-minimal,False,False,False,False,9,Mild,False,False,False,9,False
+58,1,18,Female,27.21730295,Overweight,10,Moderate,True,False,False,False,13,Moderate,True,False,False,10,True
+59,1,19,Female,20.83252961,Normal,8,Mild,False,False,False,False,3,None-minimal,False,False,False,8,False
+60,1,19,Female,21.0076678,Normal,7,Mild,False,False,False,False,10,Moderate,True,True,False,9,False
+61,1,19,Female,18.77834467,Normal,6,Mild,False,False,False,False,4,None-minimal,False,False,True,2,False
+62,1,19,Female,17.77777778,Underweight,5,Mild,False,False,False,False,9,Mild,False,False,False,13,True
+63,1,19,Female,19.22337562,Normal,8,Mild,False,False,False,False,9,Mild,False,True,False,0,False
+64,1,19,Female,23.37257618,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,7,False
+65,1,18,Male,23.95019768,Normal,4,None-minimal,False,False,True,True,8,Mild,False,True,True,4,False
+66,1,18,Male,22.85714286,Normal,10,Moderate,True,False,False,False,12,Moderate,True,False,False,6,False
+67,1,18,Female,18.31425598,Underweight,4,None-minimal,False,False,False,False,5,Mild,False,False,False,7,False
+68,1,20,Male,51.89432429,Class III Obesity,10,Moderate,True,True,False,False,11,Moderate,True,False,False,4,False
+69,1,24,Female,23.63403301,Normal,6,Mild,False,False,False,False,1,None-minimal,False,False,False,3,False
+70,1,19,Female,22.58270917,Normal,11,Moderate,True,True,False,False,8,Mild,False,False,False,4,False
+71,1,19,Female,54.55266812,Class III Obesity,8,Mild,False,False,False,False,6,Mild,False,False,False,13,True
+72,1,19,Male,26.44628099,Overweight,5,Mild,False,False,False,False,4,None-minimal,False,False,False,1,False
+73,1,20,Female,19.921875,Normal,10,Moderate,True,False,False,False,15,Severe,True,False,False,7,False
+74,1,18,Male,23.1206236,Normal,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,6,False
+75,1,19,Female,24.6097337,Normal,3,None-minimal,False,False,False,False,0,None-minimal,False,False,False,6,False
+76,1,20,Male,31.91930799,Class I Obesity,20,Severe,True,True,False,False,9,Mild,False,False,False,4,False
+77,1,19,Female,24.22145329,Normal,17,Moderately severe,True,False,False,False,5,Mild,False,False,False,10,True
+78,1,19,Female,19.81405274,Normal,7,Mild,False,False,False,False,12,Moderate,True,False,False,13,True
+79,1,20,Female,22.18934911,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,5,False
+80,1,20,Male,24.8015873,Normal,9,Mild,False,False,False,False,10,Moderate,True,False,False,5,False
+81,1,19,Female,20.70081674,Normal,4,None-minimal,False,False,False,False,6,Mild,False,False,False,8,False
+82,1,18,Male,20.86111966,Normal,5,Mild,False,False,False,False,7,Mild,False,False,False,6,False
+83,1,18,Female,26.48553975,Overweight,3,None-minimal,False,False,False,False,3,None-minimal,False,False,False,4,False
+84,1,20,Female,36.43664485,Class II Obesity,9,Mild,False,False,False,False,10,Moderate,True,False,False,5,False
+85,1,20,Female,19.83516296,Normal,4,None-minimal,False,False,False,False,5,Mild,False,False,False,5,False
+86,1,18,Male,23.18367347,Normal,3,None-minimal,False,False,True,False,4,None-minimal,False,False,False,2,False
+87,1,19,Male,20.51913409,Normal,10,Moderate,True,False,False,False,11,Moderate,True,False,False,7,False
+88,1,18,Female,21.77384236,Normal,6,Mild,False,False,False,False,2,None-minimal,False,False,False,6,False
+89,1,18,Female,26.43807082,Overweight,5,Mild,False,False,False,False,2,None-minimal,False,False,False,3,False
+90,1,18,Male,19.13580247,Normal,14,Moderate,True,False,False,False,13,Moderate,True,False,False,8,False
+91,1,19,Male,20.23355301,Normal,11,Moderate,True,True,False,False,12,Moderate,True,False,False,8,False
+92,1,18,Female,25.52964487,Overweight,14,Moderate,True,False,False,False,15,Severe,True,False,False,9,False
+93,1,19,Male,24.38237298,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,6,False
+94,1,18,Female,25.82644628,Overweight,8,Mild,False,False,False,False,7,Mild,False,False,False,4,False
+95,1,20,Female,24.1671624,Normal,5,Mild,False,False,False,False,11,Moderate,True,False,False,13,True
+96,1,19,Female,33.21799308,Class I Obesity,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,2,False
+97,1,18,Male,22.12973973,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,9,False
+98,1,18,Female,25.63691716,Overweight,6,Mild,False,False,False,False,3,None-minimal,False,False,False,1,False
+99,1,19,Female,23.4375,Normal,12,Moderate,True,False,False,False,5,Mild,False,False,False,12,True
+100,1,18,Male,23.80869017,Normal,8,Mild,False,False,False,False,9,Mild,False,False,False,9,False
+101,1,19,Male,27.42857143,Overweight,16,Moderately severe,True,False,True,False,13,Moderate,True,False,False,11,True
+102,1,18,Male,20.90419501,Normal,5,Mild,False,False,False,False,7,Mild,False,False,False,3,False
+103,1,18,Female,19.94805977,Normal,7,Mild,False,False,True,False,9,Mild,False,False,False,8,False
+104,1,18,Male,29.3877551,Overweight,9,Mild,False,False,False,False,10,Moderate,True,False,False,7,False
+105,1,18,Female,18.59012493,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,8,False
+106,1,19,Male,22.72440348,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,13,True
+107,1,19,Male,26.55596594,Overweight,5,Mild,False,False,False,False,4,None-minimal,False,False,False,2,False
+108,1,18,Male,23.67125363,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,7,False
+109,1,19,Female,19.09648548,Normal,5,Mild,False,False,False,False,2,None-minimal,False,False,False,4,False
+110,1,19,Female,25.2825699,Overweight,11,Moderate,True,False,False,True,7,Mild,False,False,True,4,False
+111,1,18,Male,21.26654064,Normal,2,None-minimal,False,False,False,False,1,None-minimal,False,False,False,2,False
+112,1,18,Male,24.48979592,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,6,False
+113,1,18,Female,33.62208773,Class I Obesity,8,Mild,False,False,False,False,14,Moderate,True,False,False,3,False
+114,1,18,Male,25.18078512,Overweight,10,Moderate,True,True,False,False,7,Mild,False,False,False,2,False
+115,1,18,Male,22.03856749,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,3,False
+116,1,18,Female,25.91068435,Overweight,12,Moderate,True,False,False,False,15,Severe,True,False,False,3,False
+117,1,18,Female,21.8299522,Normal,12,Moderate,True,False,False,False,13,Moderate,True,False,False,6,False
+118,1,18,Female,21.04804761,Normal,8,Mild,False,False,False,False,4,None-minimal,False,False,False,9,False
+119,1,18,Male,27.77670615,Overweight,7,Mild,False,False,False,False,5,Mild,False,False,False,7,False
+120,1,18,Male,24.22145329,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,6,False
+121,1,18,Female,18.75,Normal,8,Mild,False,False,False,False,8,Mild,False,False,False,13,True
+122,1,18,Male,22.77318641,Normal,7,Mild,False,False,False,False,7,Mild,False,False,False,4,False
+123,1,18,Female,24.05693475,Normal,9,Mild,False,False,False,False,15,Severe,True,False,False,13,True
+124,1,18,Female,22.85714286,Normal,5,Mild,False,False,False,False,9,Mild,False,False,False,10,True
+125,1,18,Female,19.95935549,Normal,7,Mild,False,False,False,False,7,Mild,False,False,False,10,True
+126,1,18,Male,17.57706869,Underweight,18,Moderately severe,True,True,False,False,10,Moderate,True,False,False,8,False
+127,1,19,Female,20.02884153,Normal,2,None-minimal,False,False,False,False,1,None-minimal,False,False,False,1,False
+128,1,18,Male,,Not Available,8,Mild,False,False,False,False,6,Mild,False,False,False,6,False
+129,1,19,Male,20.97117202,Normal,13,Moderate,True,False,False,False,19,Severe,True,False,False,11,True
+130,1,18,Female,27.33564014,Overweight,17,Moderately severe,True,False,True,True,16,Severe,True,True,True,3,False
+131,1,18,Female,21.2585034,Normal,11,Moderate,True,False,True,True,4,None-minimal,False,False,False,4,False
+132,1,18,Male,30.24691358,Class I Obesity,10,Moderate,True,False,False,False,5,Mild,False,False,False,9,False
+133,1,20,Male,24.21229339,Normal,0,None,False,False,False,False,2,None-minimal,False,False,False,7,False
+134,1,18,Male,25.46198063,Overweight,7,Mild,False,False,False,False,9,Mild,False,False,False,6,False
+135,1,20,Male,19.20415225,Normal,11,Moderate,True,False,True,True,2,None-minimal,False,True,True,9,False
+136,1,21,Female,22.58270917,Normal,14,Moderate,True,False,False,False,2,None-minimal,False,False,False,6,False
+137,1,18,Male,21.4532872,Normal,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,2,False
+138,1,19,Female,25.82644628,Overweight,12,Moderate,True,False,False,False,17,Severe,True,False,False,8,False
+139,1,19,Female,23.62444749,Normal,3,None-minimal,False,False,False,False,3,None-minimal,False,False,False,5,False
+140,1,18,Female,25.0995016,Overweight,11,Moderate,True,False,False,False,21,Severe,True,False,False,9,False
+141,1,19,Male,27.54820937,Overweight,6,Mild,False,False,False,False,2,None-minimal,False,False,False,5,False
+142,1,19,Female,24.03460984,Normal,11,Moderate,True,True,False,False,11,Moderate,True,False,False,10,True
+143,1,19,Female,19.48696145,Normal,12,Moderate,True,False,False,False,16,Severe,True,True,True,8,False
+144,1,18,Male,25.82644628,Overweight,5,Mild,False,False,False,False,5,Mild,False,False,False,5,False
+145,1,18,Female,23.87511478,Normal,5,Mild,False,False,False,False,12,Moderate,True,False,False,9,False
+146,1,23,Female,28.04037814,Overweight,13,Moderate,True,False,False,False,16,Severe,True,False,False,14,True
+147,1,19,Male,24.6097337,Normal,13,Moderate,True,False,False,False,11,Moderate,True,False,False,14,True
+148,1,18,Female,19.72386588,Normal,10,Moderate,True,False,False,False,12,Moderate,True,False,False,5,False
+149,1,19,Male,21.2244898,Normal,4,None-minimal,False,False,False,False,7,Mild,False,False,False,9,False
+150,1,18,Female,20.76124567,Normal,5,Mild,False,False,False,False,3,None-minimal,False,False,False,5,False
+151,1,20,Male,24.45356841,Normal,3,None-minimal,False,False,False,False,3,None-minimal,False,False,False,3,False
+152,1,18,Female,19.00390835,Normal,20,Severe,True,True,False,False,18,Severe,True,False,False,7,False
+153,1,19,Male,21.9138057,Normal,6,Mild,False,False,False,False,4,None-minimal,False,False,False,2,False
+154,1,19,Female,20.83252961,Normal,10,Moderate,True,True,False,False,9,Mild,False,True,True,6,False
+155,1,18,Female,20.81165453,Normal,13,Moderate,True,False,False,False,11,Moderate,True,False,False,5,False
+156,1,18,Female,17.62538055,Underweight,2,None-minimal,False,False,False,False,7,Mild,False,False,False,4,False
+157,1,18,Female,19.60715661,Normal,7,Mild,False,False,False,False,4,None-minimal,False,False,False,4,False
+158,1,18,Male,,Not Available,2,None-minimal,False,False,False,False,1,None-minimal,False,False,False,7,False
+159,1,20,Male,27.47252747,Overweight,18,Moderately severe,True,False,True,True,19,Severe,True,True,True,9,False
+160,1,18,Female,32.11195241,Class I Obesity,9,Mild,False,False,False,False,3,None-minimal,False,False,False,8,False
+161,1,18,Male,24.22145329,Normal,5,Mild,False,False,False,False,6,Mild,False,False,False,0,False
+162,1,18,Female,27.6816609,Overweight,5,Mild,False,False,False,False,4,None-minimal,False,False,False,2,False
+163,1,18,Male,27.16691927,Overweight,7,Mild,False,False,False,False,4,None-minimal,False,False,False,11,True
+164,1,20,Female,21.2585034,Normal,4,None-minimal,False,False,False,False,5,Mild,False,False,False,8,False
+165,1,19,Male,20.61925365,Normal,19,Moderately severe,True,False,False,False,11,Moderate,True,False,False,1,False
+166,1,19,Female,23.03004535,Normal,2,None-minimal,False,False,False,False,8,Mild,False,False,False,9,False
+167,1,18,Male,28.08988764,Overweight,2,None-minimal,False,False,False,False,1,None-minimal,False,False,False,,
+168,1,18,Male,21.51385851,Normal,10,Moderate,True,True,False,True,9,Mild,False,False,True,12,True
+169,1,18,Female,19.94805977,Normal,4,None-minimal,False,False,False,False,5,Mild,False,False,False,,
+170,1,19,Female,23.05175491,Normal,4,None-minimal,False,False,False,False,8,Mild,False,False,False,6,False
+171,1,18,Male,21.97133586,Normal,7,Mild,False,False,False,False,5,Mild,False,False,False,1,False
+172,1,19,Female,32.9476584,Class I Obesity,5,Mild,False,False,False,False,12,Moderate,True,False,False,3,False
+173,1,18,Female,21.30394858,Normal,7,Mild,False,False,False,False,3,None-minimal,False,False,False,7,False
+174,1,19,Female,15.41826527,Underweight,3,None-minimal,False,False,False,False,13,Moderate,True,False,False,10,True
+175,1,20,Male,24.81481481,Normal,11,Moderate,True,False,False,False,10,Moderate,True,False,False,8,False
+176,1,18,Male,23.24380165,Normal,5,Mild,False,False,False,False,3,None-minimal,False,False,False,4,False
+177,1,18,Male,20.41522491,Normal,13,Moderate,True,False,False,False,15,Severe,True,False,False,9,False
+178,1,18,Male,29.83940972,Overweight,10,Moderate,True,True,True,True,11,Moderate,True,True,True,7,False
+179,1,19,Male,24.67550027,Normal,1,None-minimal,False,False,False,False,0,None-minimal,False,False,False,6,False
+180,1,18,Female,19.60715661,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,4,False
+181,1,20,Male,27.77777778,Overweight,1,None-minimal,False,False,False,False,3,None-minimal,False,False,False,6,False
+182,1,18,Male,29.536862,Overweight,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,3,False
+183,1,18,Female,20.70081674,Normal,7,Mild,False,False,False,False,8,Mild,False,False,False,5,False
+184,1,19,Male,24.22145329,Normal,6,Mild,False,False,False,False,11,Moderate,True,True,True,5,False
+185,1,18,Male,25.2493372,Overweight,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,2,False
+186,1,19,Female,21.63114885,Normal,7,Mild,False,False,False,False,7,Mild,False,False,False,10,True
+187,1,19,Male,20.52892163,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,0,False
+188,1,23,Female,23.87511478,Normal,10,Moderate,True,False,False,False,17,Severe,True,False,False,7,False
+189,1,21,Female,25.96454217,Overweight,17,Moderately severe,True,False,False,False,14,Moderate,True,False,False,5,False
+190,1,20,Male,34.89439853,Class I Obesity,2,None-minimal,False,False,False,False,6,Mild,False,False,False,4,False
+191,1,20,Male,22.53061224,Normal,17,Moderately severe,True,True,False,False,7,Mild,False,False,False,3,False
+192,1,26,Male,30.47796622,Class I Obesity,6,Mild,False,False,False,False,5,Mild,False,False,False,8,False
+193,1,20,Female,25.90945695,Overweight,7,Mild,False,False,False,False,4,None-minimal,False,False,False,8,False
+194,1,19,Female,26.66666667,Overweight,14,Moderate,True,False,False,False,21,Severe,True,False,False,14,True
+195,1,20,Female,27.63605442,Overweight,9,Mild,False,False,False,False,10,Moderate,True,True,False,8,False
+196,1,19,Female,22.75830678,Normal,12,Moderate,True,False,False,False,9,Mild,False,False,False,13,True
+197,1,20,Female,24.50894577,Normal,16,Moderately severe,True,False,False,False,13,Moderate,True,False,False,10,True
+198,1,19,Female,23.49523687,Normal,5,Mild,False,False,False,False,4,None-minimal,False,False,False,5,False
+199,1,19,Female,25.31545429,Overweight,7,Mild,False,False,False,False,16,Severe,True,False,False,12,True
+200,1,19,Female,19.1953028,Normal,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,7,False
+201,1,23,Male,29.0687733,Overweight,6,Mild,False,False,False,False,9,Mild,False,False,False,9,False
+202,1,19,Male,25.43268596,Overweight,10,Moderate,True,False,False,False,12,Moderate,True,False,False,8,False
+203,1,19,Female,30.44982699,Class I Obesity,14,Moderate,True,False,False,False,12,Moderate,True,False,False,8,False
+204,1,19,Female,20.06920415,Normal,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,6,False
+205,1,19,Female,16.34527089,Underweight,18,Moderately severe,True,False,True,True,17,Severe,True,True,True,4,False
+206,1,20,Female,26.07897153,Overweight,19,Moderately severe,True,True,False,False,16,Severe,True,False,False,12,True
+207,1,18,Female,25.20920136,Overweight,10,Moderate,True,False,True,True,9,Mild,False,False,False,6,False
+208,1,19,Male,22.98190175,Normal,9,Mild,False,False,False,False,8,Mild,False,False,False,12,True
+209,1,21,Male,24.89706023,Normal,15,Moderately severe,True,False,False,True,5,Mild,False,False,False,1,False
+210,1,20,Male,32.69054178,Class I Obesity,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,5,False
+211,1,19,Male,23.58832922,Normal,4,None-minimal,False,False,False,False,1,None-minimal,False,False,False,4,False
+212,1,19,Male,19.95728441,Normal,3,None-minimal,False,False,False,False,3,None-minimal,False,False,False,4,False
+213,1,20,Male,23.12406059,Normal,5,Mild,False,False,False,True,9,Mild,False,True,True,6,False
+214,1,20,Female,20.504934,Normal,7,Mild,False,False,False,False,6,Mild,False,False,False,4,False
+215,1,21,Male,16.70620468,Underweight,6,Mild,False,False,False,False,8,Mild,False,False,False,4,False
+216,1,24,Male,28.7037037,Overweight,7,Mild,False,False,True,True,4,None-minimal,False,True,True,7,False
+217,1,20,Male,26.21882086,Overweight,23,Severe,True,True,True,True,2,None-minimal,False,True,True,11,True
+218,1,20,Male,25.10239133,Overweight,3,None-minimal,False,False,True,True,5,Mild,False,False,False,3,False
+219,1,19,Male,20.90238586,Normal,0,None,False,False,False,False,0,None-minimal,False,False,False,7,False
+220,1,20,Male,21.67211013,Normal,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,3,False
+221,1,21,Female,34.0490306,Class I Obesity,8,Mild,True,True,False,False,10,Moderate,True,False,False,7,False
+222,1,20,Female,24.15881797,Normal,5,Mild,False,False,False,True,6,Mild,False,False,True,6,False
+223,1,19,Female,22.20633069,Normal,8,Mild,False,False,False,False,8,Mild,False,False,False,,
+224,1,19,Female,23.63403301,Normal,7,Mild,False,False,False,False,11,Moderate,True,False,False,6,False
+225,1,19,Female,22.86236854,Normal,2,None-minimal,False,False,False,False,3,None-minimal,False,False,False,4,False
+226,1,18,Female,19.94805977,Normal,6,Mild,False,False,False,False,9,Mild,False,True,False,4,False
+227,1,24,Male,35.67181926,Class II Obesity,24,Severe,True,True,False,False,15,Severe,True,False,False,18,True
+228,1,19,Female,27.16049383,Overweight,7,Mild,False,False,False,False,6,Mild,False,False,True,3,False
+229,1,19,Female,22.32142857,Normal,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,6,False
+230,1,19,Female,23.4375,Normal,10,Moderate,True,True,False,False,8,Mild,False,False,True,17,True
+231,1,19,Female,21.63114885,Normal,3,None-minimal,False,False,False,False,3,None-minimal,False,False,True,4,False
+232,1,21,Male,21.60493827,Normal,3,None-minimal,False,False,False,False,5,Mild,False,False,False,7,False
+233,1,19,Male,24.74274483,Normal,21,Severe,True,True,False,False,16,Severe,True,False,False,13,True
+234,1,19,Female,19.83471074,Normal,5,Mild,False,False,False,False,16,Severe,True,False,False,7,False
+235,1,18,Male,34.28571429,Class I Obesity,16,Moderately severe,True,True,False,False,19,Severe,True,False,False,7,False
+236,1,19,Female,22.86236854,Normal,15,Moderately severe,True,True,False,False,16,Severe,True,False,False,13,True
+237,1,23,Male,21.13271344,Normal,10,Moderate,True,False,True,True,10,Moderate,True,True,False,3,False
+238,1,21,Female,26.25958475,Overweight,14,Moderate,True,False,False,False,5,Mild,False,False,False,2,False
+239,1,22,Female,19.81784449,Normal,10,Moderate,True,False,True,True,8,Mild,False,True,True,9,False
+240,1,20,Female,26.70940171,Overweight,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,4,False
+241,1,20,Female,29.296875,Overweight,23,Severe,True,True,False,False,20,Severe,True,False,False,13,True
+242,1,20,Female,27.23922448,Overweight,10,Moderate,True,False,False,False,17,Severe,True,False,False,11,True
+243,1,19,Female,25.47666009,Overweight,5,Mild,False,False,False,False,9,Mild,False,False,True,6,False
+244,1,19,Male,32.84660635,Class I Obesity,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,4,False
+245,1,19,Female,18.42403628,Underweight,24,Severe,True,True,True,True,21,Severe,True,False,False,5,False
+246,1,19,Male,23.4375,Normal,2,None-minimal,False,False,False,False,4,None-minimal,False,False,False,7,False
+247,1,21,Male,23.93948099,Normal,4,None-minimal,False,False,False,False,2,None-minimal,False,False,False,11,True
+248,1,19,Female,21.79930796,Normal,8,Mild,False,False,True,True,7,Mild,False,False,False,5,False
+249,1,20,Female,17.85651763,Underweight,8,Mild,False,False,False,False,8,Mild,False,False,False,4,False
+250,1,19,Female,20.07960128,Normal,4,None-minimal,False,False,False,False,14,Moderate,True,False,False,3,False
+251,1,19,Female,25.21735858,Overweight,8,Mild,False,False,False,False,10,Moderate,True,False,False,9,False
+252,1,31,Male,23.12406059,Normal,11,Moderate,True,False,True,False,14,Moderate,True,False,False,4,False
+253,1,20,Female,19.37716263,Normal,5,Mild,False,False,True,False,3,None-minimal,False,False,False,6,False
+254,1,20,Female,19.57168128,Normal,4,None-minimal,False,False,True,True,6,Mild,False,False,False,12,True
+255,1,18,Female,19.72386588,Normal,9,Mild,False,False,False,False,9,Mild,False,False,False,8,False
+256,1,21,Female,20.76124567,Normal,11,Moderate,True,False,True,True,17,Severe,True,False,False,8,False
+257,1,19,Female,21.10726644,Normal,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,3,False
+258,1,20,Female,24.8015873,Normal,4,None-minimal,False,False,False,False,6,Mild,False,False,False,5,False
+259,1,19,Male,19.72318339,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,3,False
+260,1,20,Male,21.97133586,Normal,8,Mild,False,False,False,False,7,Mild,False,False,True,8,False
+261,1,19,Female,22.32891328,Normal,10,Moderate,True,False,True,False,5,Mild,False,False,False,4,False
+262,1,19,Male,21.43460935,Normal,14,Moderate,True,False,False,False,10,Moderate,True,False,False,4,False
+263,1,19,Female,18.21832243,Underweight,2,None-minimal,False,False,False,False,2,None-minimal,False,False,False,7,False
+264,1,19,Female,26.2226847,Overweight,10,Moderate,True,False,True,False,14,Moderate,True,True,False,7,False
+265,1,19,Female,22.18934911,Normal,5,Mild,False,False,False,False,2,None-minimal,False,False,False,7,False
+266,1,21,Male,25.71219869,Overweight,17,Moderately severe,True,False,False,False,14,Moderate,True,False,False,14,True
+267,1,20,Male,20.00656932,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,7,False
+268,1,19,Male,24.69135802,Normal,4,None-minimal,False,False,True,True,1,None-minimal,False,True,True,6,False
+269,1,20,Male,25.28721121,Overweight,7,Mild,False,False,False,False,2,None-minimal,False,False,False,8,False
+270,1,24,Male,23.62028791,Normal,4,None-minimal,False,False,False,False,1,None-minimal,False,False,False,8,False
+271,1,22,Male,26.2345679,Overweight,5,Mild,False,False,False,False,3,None-minimal,False,False,False,5,False
+272,1,19,Female,32.05128205,Class I Obesity,5,Mild,False,False,False,False,7,Mild,False,False,False,4,False
+273,1,20,Female,19.921875,Normal,8,Mild,False,False,True,True,8,Mild,False,False,False,7,False
+274,1,21,Female,26.29757785,Overweight,9,Mild,False,False,False,False,7,Mild,False,False,False,9,False
+275,1,19,Male,25.53544639,Overweight,6,Mild,False,False,False,False,0,None-minimal,False,False,False,5,False
+276,2,19,Male,21.15885417,Normal,17,Moderately severe,True,True,False,False,21,Severe,True,False,False,8,False
+277,2,20,Female,22.18934911,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,3,False
+278,2,21,Male,22.99168975,Normal,3,None-minimal,False,False,False,False,8,Mild,False,False,False,6,False
+279,2,19,Female,19.37716263,Normal,9,Mild,False,False,False,False,9,Mild,False,False,False,1,False
+280,2,21,Male,22.72440348,Normal,8,Mild,False,False,False,False,6,Mild,False,False,False,6,False
+281,2,20,Male,26.88172043,Overweight,8,Mild,False,False,False,False,7,Mild,False,False,False,10,True
+282,2,25,Female,22.86253448,Normal,8,Mild,False,False,False,False,14,Moderate,True,False,False,12,True
+283,2,19,Female,22.64737696,Normal,5,Mild,False,False,False,False,6,Mild,False,False,False,10,True
+284,2,20,Female,22.03172568,Normal,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,10,True
+285,2,20,Male,29.0687733,Overweight,12,Moderate,True,False,False,False,3,None-minimal,False,False,False,5,False
+286,2,19,Male,24.25867407,Normal,7,Mild,False,False,False,False,3,None-minimal,False,False,False,11,True
+287,2,20,Male,19.94321255,Normal,8,Mild,False,False,False,False,1,None-minimal,False,False,False,2,False
+288,2,23,Female,41.40163348,Class III Obesity,10,Moderate,True,True,False,False,9,Mild,False,False,False,11,True
+289,2,20,Female,21.2585034,Normal,15,Moderately severe,True,True,False,False,18,Severe,True,False,False,18,True
+290,2,20,Female,26.70940171,Overweight,11,Moderate,True,False,False,False,13,Moderate,True,False,False,9,False
+291,2,21,Female,33.05785124,Class I Obesity,12,Moderate,True,False,False,False,8,Mild,False,,False,6,False
+292,2,19,Female,23.52941176,Normal,19,Moderately severe,True,False,False,False,21,Severe,True,False,False,15,True
+293,2,20,Female,27.30996814,Overweight,8,Mild,False,False,True,False,6,Mild,False,False,False,4,False
+294,2,20,Female,27.88761707,Overweight,17,Moderately severe,True,False,False,False,15,Severe,True,False,False,14,True
+295,2,20,Male,25.390625,Overweight,8,Mild,False,False,False,False,3,None-minimal,False,False,False,7,False
+296,2,19,Male,21.73650525,Normal,4,None-minimal,True,True,True,False,7,Mild,False,False,False,0,False
+297,2,19,Female,23.4375,Normal,4,None-minimal,False,False,False,False,8,Mild,False,False,False,7,False
+298,2,20,Male,23.14814815,Normal,7,Mild,True,True,False,,5,Mild,False,False,False,8,False
+299,2,19,Female,16.89623508,Underweight,24,Severe,True,False,False,False,19,Severe,True,False,False,11,True
+300,2,23,Female,18.90359168,Normal,2,None-minimal,False,False,True,True,7,Mild,False,True,True,5,False
+301,2,20,Male,22.54595907,Normal,7,Mild,False,False,False,False,14,Moderate,True,False,False,11,True
+302,2,19,Female,20.07733492,Normal,10,Moderate,True,True,False,False,10,Moderate,True,False,False,14,True
+303,2,19,Male,21.97735112,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,4,False
+304,2,20,Female,18.359375,Underweight,12,Moderate,True,False,False,False,9,Mild,False,False,False,6,False
+305,2,19,Male,22.85714286,Normal,16,Moderately severe,True,False,False,False,17,Severe,True,False,False,6,False
+306,2,19,Male,22.22906193,Normal,7,Mild,False,False,False,False,4,None-minimal,False,False,False,3,False
+307,2,19,Female,19.48696145,Normal,16,Moderately severe,True,True,False,False,16,Severe,True,False,False,11,True
+308,2,19,Female,24.00548697,Normal,10,Moderate,True,False,False,False,7,Mild,False,False,False,4,False
+309,2,19,Female,22.94213045,Normal,13,Moderate,True,False,False,False,13,Moderate,True,False,False,8,False
+310,2,19,Female,18.33910035,Underweight,7,Mild,False,False,False,False,16,Severe,True,False,False,6,False
+311,2,18,Male,26.85185185,Overweight,2,None-minimal,False,False,False,False,5,Mild,False,False,False,9,False
+312,2,19,Female,23.05175491,Normal,12,Moderate,True,False,False,False,8,Mild,False,False,False,18,True
+313,2,19,Female,19.05197378,Normal,11,Moderate,True,False,False,False,10,Moderate,True,False,False,10,True
+314,2,19,Female,20.95717116,Normal,8,Mild,False,False,False,False,13,Moderate,True,False,False,6,False
+315,2,19,Male,22.03856749,Normal,8,Mild,False,False,False,False,17,Severe,True,False,False,8,False
+316,2,19,Female,23.61275089,Normal,11,Moderate,True,False,False,False,19,Severe,True,False,False,2,False
+317,2,20,Female,21.71925011,Normal,14,Moderate,True,True,False,False,18,Severe,True,False,False,4,False
+318,2,19,Female,19.46740129,Normal,16,Moderately severe,True,True,False,False,8,Mild,False,False,False,11,True
+319,2,20,Female,25.76298058,Overweight,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,1,False
+320,2,24,Male,25.64891762,Overweight,10,Moderate,True,False,False,False,12,Moderate,True,False,False,6,False
+321,2,20,Male,25.61728395,Overweight,4,None-minimal,False,False,False,False,0,None-minimal,False,False,False,2,False
+322,2,19,Male,20.56932966,Normal,5,Mild,False,False,False,False,7,Mild,False,False,False,10,True
+323,2,19,Female,21.75546853,Normal,11,Moderate,True,False,False,False,6,Mild,False,False,True,11,True
+324,2,19,Female,29.06060712,Overweight,8,Mild,False,False,False,False,10,Moderate,True,False,False,4,False
+325,2,20,Female,21.93634741,Normal,5,Mild,False,False,False,False,9,Mild,False,False,False,4,False
+326,2,21,Male,23.52941176,Normal,10,Moderate,True,False,False,False,6,Mild,False,False,False,3,False
+327,2,22,Male,20.79672989,Normal,10,Moderate,True,False,False,False,4,None-minimal,False,False,False,7,False
+328,2,19,Female,23.8330046,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,7,False
+329,2,19,Male,23.44934084,Normal,11,Moderate,True,False,False,False,8,Mild,False,False,False,13,True
+330,2,23,Male,21.0076678,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,10,True
+331,2,19,Female,21.96712018,Normal,10,Moderate,True,False,False,False,11,Moderate,True,False,False,8,False
+332,2,19,Male,22.72440348,Normal,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,3,False
+333,2,18,Female,23.23345618,Normal,6,Mild,False,False,False,False,7,Mild,False,False,False,2,False
+334,2,21,Male,22.46003435,Normal,4,None-minimal,False,False,False,False,10,Moderate,True,False,False,0,False
+335,2,19,Male,,Not Available,3,None-minimal,False,False,False,False,0,None-minimal,False,False,False,7,False
+336,2,20,Male,20.74755019,Normal,9,Mild,False,False,False,False,5,Mild,False,False,False,1,False
+337,2,19,Female,21.51142659,Normal,6,Mild,False,False,False,False,10,Moderate,True,False,False,4,False
+338,2,19,Female,21.3577956,Normal,6,Mild,False,False,False,False,7,Mild,False,False,True,3,False
+339,2,19,Female,20.9572742,Normal,4,None-minimal,False,False,False,False,8,Mild,False,False,False,9,False
+340,2,20,Male,21.63331531,Normal,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,2,False
+341,2,19,Male,25.68956193,Overweight,7,Mild,False,False,False,False,3,None-minimal,False,False,False,10,True
+342,2,20,Female,20.2020202,Normal,23,Severe,True,False,False,False,13,Moderate,True,False,False,14,True
+343,2,20,Male,20.76124567,Normal,7,Mild,False,False,False,False,5,Mild,False,False,False,4,False
+344,2,19,Male,24.96494648,Normal,6,Mild,False,False,False,False,3,None-minimal,False,False,False,9,False
+345,2,21,Male,35.91836735,Class II Obesity,11,Moderate,True,False,False,False,5,Mild,False,False,False,8,False
+346,2,19,Male,24.22145329,Normal,11,Moderate,True,False,False,False,10,Moderate,True,False,False,6,False
+347,2,19,Female,28.30385016,Overweight,6,Mild,True,True,False,False,3,None-minimal,False,False,False,4,False
+348,2,19,Female,22.02432251,Normal,9,Mild,False,False,False,False,4,None-minimal,False,False,False,12,True
+349,2,22,Male,25.46938776,Overweight,12,Moderate,True,False,False,False,9,Mild,False,False,False,7,False
+350,2,22,Female,19.77769867,Normal,8,Mild,False,False,False,False,11,Moderate,True,False,False,6,False
+351,2,19,Female,17.92821543,Underweight,7,Mild,False,False,False,False,10,Moderate,True,False,False,8,False
+352,2,21,Male,17.7221172,Underweight,6,Mild,False,False,False,False,10,Moderate,True,False,False,5,False
+353,2,19,Male,23.12406059,Normal,5,Mild,False,False,False,False,2,None-minimal,False,False,False,2,False
+354,2,22,Male,22.49134948,Normal,11,Moderate,True,False,False,False,13,Moderate,True,False,False,9,False
+355,2,20,Male,23.98687034,Normal,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,11,True
+356,2,19,Female,24.45606342,Normal,7,Mild,False,False,False,False,16,Severe,True,False,False,14,True
+357,2,19,Male,27.17063157,Overweight,8,Mild,False,False,False,False,6,Mild,False,False,False,1,False
+358,2,21,Male,23.56663223,Normal,6,Mild,False,False,False,False,7,Mild,False,False,False,9,False
+359,2,22,Male,28.982007,Overweight,7,Mild,False,False,False,True,15,Severe,True,False,False,7,False
+360,2,19,Female,22.03856749,Normal,7,Mild,False,False,False,False,6,Mild,False,False,False,5,False
+361,2,20,Male,23.37472608,Normal,5,Mild,False,False,False,False,3,None-minimal,False,False,False,6,False
+362,2,18,Female,24.6097337,Normal,9,Mild,False,False,False,False,8,Mild,False,False,False,4,False
+363,2,20,Male,21.38099285,Normal,11,Moderate,True,False,False,False,7,Mild,False,False,False,8,False
+364,2,19,Female,33.9100346,Class I Obesity,15,Moderately severe,True,True,False,False,16,Severe,True,False,False,8,False
+365,2,20,Female,20.703125,Normal,11,Moderate,True,False,False,False,12,Moderate,True,False,False,9,False
+366,2,20,Male,23.56663223,Normal,3,None-minimal,False,False,False,False,8,Mild,False,False,False,5,False
+367,2,19,Male,38.78116343,Class II Obesity,13,Moderate,True,False,False,False,9,Mild,False,True,True,2,False
+368,2,19,Male,22.28259211,Normal,7,Mild,False,False,False,False,12,Moderate,True,False,False,6,False
+369,2,19,Female,18.49649888,Underweight,7,Mild,False,False,False,False,2,None-minimal,False,False,False,8,False
+370,2,21,Male,25.21735858,Overweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,3,False
+371,2,19,Female,23.01117686,Normal,4,None-minimal,False,False,False,False,2,None-minimal,False,False,False,5,False
+372,2,18,Male,24.67550027,Normal,5,Mild,False,False,False,False,3,None-minimal,False,False,False,7,False
+373,2,20,Female,23.30905307,Normal,5,Mild,False,False,False,False,4,None-minimal,False,False,False,4,False
+374,2,21,Female,22.50692521,Normal,9,Mild,False,False,False,False,9,Mild,False,False,False,7,False
+375,2,19,Male,31.45643284,Class I Obesity,3,None-minimal,False,False,False,False,3,None-minimal,False,False,False,3,False
+376,2,19,Male,19.72103697,Normal,10,Moderate,True,True,False,False,11,Moderate,True,False,False,12,True
+377,2,20,Male,25.59220998,Overweight,6,Mild,False,False,False,False,8,Mild,False,False,False,8,False
+378,2,19,Female,20.56932966,Normal,14,Moderate,True,False,False,False,15,Severe,True,False,False,11,True
+379,2,19,Female,18.96192742,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,3,False
+380,2,19,Male,24.48565201,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,3,False
+381,2,20,Male,22.12973973,Normal,3,None-minimal,False,False,False,False,5,Mild,False,False,False,6,False
+382,2,19,Female,22.93975069,Normal,7,Mild,False,False,False,,0,None-minimal,,,,,
+383,2,18,Female,19.6282647,Normal,11,Moderate,True,False,False,False,16,Severe,True,False,False,9,False
+384,2,22,Male,25.55932916,Overweight,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,6,False
+385,2,19,Male,20.90419501,Normal,4,None-minimal,False,False,False,False,2,None-minimal,False,False,False,3,False
+386,2,20,Female,17.578125,Underweight,3,None-minimal,False,False,False,False,9,Mild,False,False,False,3,False
+387,2,19,Female,18.5546875,Normal,9,Mild,False,False,False,False,11,Moderate,True,False,False,12,True
+388,2,20,Female,20.32443826,Normal,12,Moderate,True,False,False,False,20,Severe,True,False,False,17,True
+389,2,19,Female,16.60899654,Underweight,6,Mild,False,False,False,False,10,Moderate,True,False,False,5,False
+390,2,19,Female,39.0625,Class II Obesity,18,Moderately severe,True,True,False,False,19,Severe,True,False,False,18,True
+391,2,19,Female,19.15119182,Normal,5,Mild,False,False,False,False,3,None-minimal,False,False,False,2,False
+392,2,19,Male,22.85714286,Normal,9,Mild,False,False,False,False,8,Mild,False,False,False,6,False
+393,2,19,Male,24.22145329,Normal,0,,,False,False,False,6,Mild,False,False,False,7,False
+394,2,20,Female,19.48738275,Normal,5,Mild,False,False,False,False,7,Mild,False,False,False,6,False
+395,2,20,Female,18.75,Normal,11,Moderate,True,False,False,False,0,None-minimal,False,False,False,0,False
+396,2,19,Male,26.29757785,Overweight,6,Mild,False,False,False,False,6,Mild,False,False,False,1,False
+397,2,20,Male,24.15881797,Normal,7,Mild,False,False,False,False,7,Mild,False,False,False,1,False
+398,2,19,Male,25.53544639,Overweight,8,Mild,False,False,False,False,6,Mild,False,False,False,4,False
+399,2,21,Female,17.14677641,Underweight,8,Mild,False,False,False,False,9,Mild,False,True,False,16,True
+400,2,20,Female,24.67105263,Normal,4,None-minimal,False,False,False,False,2,None-minimal,False,False,False,1,False
+401,2,20,Female,25.6311675,Overweight,8,Mild,False,False,False,False,17,Severe,True,False,False,7,False
+402,2,19,Male,30.47796622,Class I Obesity,9,Mild,True,True,False,False,7,Mild,False,False,False,8,False
+403,2,20,Female,19.70553242,Normal,5,Mild,False,False,False,False,8,Mild,False,False,False,3,False
+404,2,20,Male,24.22145329,Normal,4,None-minimal,False,False,False,False,2,None-minimal,False,False,False,3,False
+405,2,19,Male,19.68459483,Normal,8,Mild,True,True,True,False,7,Mild,False,True,False,1,False
+406,2,19,Female,22.48132907,Normal,11,Moderate,True,True,False,False,0,None-minimal,,False,True,0,False
+407,2,21,Male,26.57589059,Overweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,3,False
+408,2,21,Female,33.05785124,Class I Obesity,20,Severe,True,False,False,False,16,Severe,True,False,False,31,True
+409,2,19,Female,19.70553242,Normal,9,Mild,False,False,False,False,9,Mild,False,False,False,11,True
+410,2,23,Female,23.4375,Normal,7,Mild,False,False,True,True,4,None-minimal,False,False,False,4,False
+411,2,19,Female,21.75546853,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,3,False
+412,2,19,Male,21.60493827,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,5,False
+413,2,20,Male,22.85714286,Normal,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,2,False
+414,2,20,Male,28.40054796,Overweight,6,Mild,False,False,False,False,4,None-minimal,False,False,False,7,False
+415,2,19,Male,24.69135802,Normal,6,Mild,False,False,False,False,2,None-minimal,False,False,False,0,False
+416,2,19,Male,21.14631991,Normal,7,Mild,False,False,False,False,11,Moderate,True,False,False,8,False
+417,2,24,Male,33.80205516,Class I Obesity,8,Mild,False,False,False,False,9,Mild,False,False,False,9,False
+418,2,19,Male,25.01352082,Overweight,5,Mild,False,False,False,True,5,Mild,False,False,True,6,False
+419,2,21,Male,30.86419753,Class I Obesity,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,6,False
+420,2,20,Male,22.16066482,Normal,6,Mild,False,False,False,False,7,Mild,False,False,False,17,True
+421,2,19,Male,26.61934339,Overweight,10,Moderate,True,True,False,False,4,None-minimal,False,False,False,7,False
+422,2,19,Male,19.25261962,Normal,18,Moderately severe,True,False,False,False,14,Moderate,True,False,False,24,True
+423,2,19,Male,20.38156971,Normal,17,Moderately severe,True,False,False,False,9,Mild,False,False,False,7,False
+424,2,19,Male,24.69135802,Normal,5,Mild,False,False,False,False,2,None-minimal,False,False,False,5,False
+425,2,21,Female,20.76124567,Normal,8,Mild,False,False,False,False,13,Moderate,True,False,False,4,False
+426,2,19,Male,25.46938776,Overweight,5,Mild,False,False,False,False,1,None-minimal,False,False,False,8,False
+427,2,19,Male,23.88946281,Normal,10,Moderate,True,True,True,True,8,Mild,False,False,False,32,True
+428,2,19,Male,26.98961938,Overweight,5,Mild,False,False,False,False,5,Mild,False,False,False,6,False
+429,2,20,Male,19.57168128,Normal,7,Mild,False,False,False,False,12,Moderate,True,False,False,14,True
+430,2,20,Male,23.26869806,Normal,9,Mild,False,False,False,False,4,None-minimal,False,False,False,0,False
+431,2,20,Female,23.7332384,Normal,7,Mild,False,False,False,False,13,Moderate,True,False,False,12,True
+432,2,19,Female,21.67125803,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,3,False
+433,2,20,Female,23.4375,Normal,6,Mild,False,False,True,True,10,Moderate,True,True,True,9,False
+434,2,19,Female,21.70792339,Normal,6,Mild,False,False,False,False,14,Moderate,True,True,True,3,False
+435,2,19,Male,23.183391,Normal,6,Mild,False,False,False,False,1,None-minimal,False,False,False,2,False
+436,2,21,Male,26.2345679,Overweight,8,Mild,False,False,False,True,6,Mild,False,False,False,0,False
+437,2,19,Male,20.19946976,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,10,True
+438,2,19,Female,22.65625,Normal,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,9,False
+439,2,19,Male,26.2345679,Overweight,10,Moderate,True,False,False,False,9,Mild,False,False,False,,
+440,2,19,Male,25.33500198,Overweight,7,Mild,True,True,False,False,13,Moderate,True,False,False,20,True
+441,2,19,Female,22.20633069,Normal,6,Mild,False,False,False,False,4,None-minimal,False,False,False,5,False
+442,2,23,Female,19.23356075,Normal,8,Mild,False,False,False,False,11,Moderate,True,False,True,8,False
+443,2,19,Male,20.0617284,Normal,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,4,False
+444,2,19,Female,20.07733492,Normal,4,None-minimal,False,False,False,False,5,Mild,False,False,False,4,False
+445,2,19,Male,25.2493372,Overweight,0,None,False,False,False,False,1,None-minimal,False,False,False,4,False
+446,2,19,Female,22.65625,Normal,7,Mild,True,True,True,True,12,Moderate,True,True,True,3,False
+447,2,19,Male,22.47120876,Normal,7,Mild,False,False,False,False,1,None-minimal,False,False,False,0,False
+448,2,20,Male,21.44756785,Normal,8,Mild,False,False,False,False,1,None-minimal,False,False,False,5,False
+449,2,20,Female,22.72333795,Normal,12,Moderate,True,False,False,False,14,Moderate,True,False,False,8,False
+450,2,19,Female,28.3446712,Overweight,10,Moderate,True,False,False,False,7,Mild,False,False,False,5,False
+451,2,19,Male,26.98961938,Overweight,7,Mild,True,True,False,False,10,Moderate,True,False,False,11,True
+452,2,19,Male,26.44628099,Overweight,3,None-minimal,False,False,False,,0,None-minimal,,,,,
+453,2,20,Male,19.94321255,Normal,8,Mild,False,False,False,False,1,None-minimal,False,False,False,2,False
+454,2,19,Male,24.25867407,Normal,7,Mild,False,False,False,False,3,None-minimal,False,False,False,11,True
+455,2,20,Male,29.0687733,Overweight,12,Moderate,True,False,False,False,3,None-minimal,False,False,False,5,False
+456,2,20,Female,22.03172568,Normal,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,10,True
+457,2,19,Female,22.64737696,Normal,5,Mild,False,False,False,False,6,Mild,False,False,False,10,True
+458,2,25,Female,22.86253448,Normal,8,Mild,False,False,False,False,14,Moderate,True,False,False,12,True
+459,2,20,Male,26.88172043,Overweight,8,Mild,False,False,False,False,7,Mild,False,False,False,10,True
+460,2,21,Male,22.72440348,Normal,8,Mild,False,False,False,False,6,Mild,False,False,False,9,False
+461,2,19,Female,19.37716263,Normal,9,Mild,False,False,False,False,9,Mild,False,False,False,1,False
+462,2,21,Male,22.99168975,Normal,3,None-minimal,False,False,False,False,8,Mild,False,False,False,6,False
+463,2,20,Female,22.18934911,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,3,False
+464,2,19,Male,21.15885417,Normal,17,Moderately severe,True,True,False,False,21,Severe,True,False,False,8,False
+465,2,20,Male,22.64737696,Normal,6,Mild,False,False,False,False,5,Mild,False,False,False,9,False
+466,2,19,Female,20.19509221,Normal,1,None-minimal,False,False,False,False,5,Mild,False,False,False,9,False
+467,2,20,Female,29.51593861,Overweight,5,Mild,False,False,False,False,2,None-minimal,False,False,False,3,False
+468,3,20,Female,23.42355741,Normal,13,Moderate,True,False,False,False,11,Moderate,True,False,False,8,False
+469,3,20,Male,20.70081674,Normal,5,Mild,False,False,False,False,4,None-minimal,False,False,False,1,False
+470,3,21,Male,24.21229339,Normal,5,Mild,False,False,False,False,4,None-minimal,False,False,False,2,False
+471,3,20,Female,21.64412071,Normal,2,None-minimal,False,False,False,False,2,None-minimal,False,False,False,9,False
+472,3,20,Female,17.63085399,Underweight,8,Mild,False,False,False,False,9,Mild,False,False,False,8,False
+473,3,20,Female,19.1953028,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,2,False
+474,3,20,Female,20.32443826,Normal,13,Moderate,True,False,False,False,5,Mild,False,False,False,4,False
+475,3,22,Female,25.29937595,Overweight,16,Moderately severe,True,True,False,False,15,Severe,True,False,False,8,False
+476,3,20,Male,24.48979592,Normal,14,Moderate,True,False,False,False,9,Mild,False,True,True,5,False
+477,3,20,Female,25.390625,Overweight,3,None-minimal,False,False,False,False,8,Mild,False,False,False,3,False
+478,3,20,Female,23.4375,Normal,9,Mild,False,False,False,False,8,Mild,False,False,False,4,False
+479,3,21,Female,23.42209073,Normal,5,Mild,False,False,False,False,9,Mild,False,False,False,7,False
+480,3,22,Female,22.76943835,Normal,8,Mild,False,False,False,False,11,Moderate,True,False,False,9,False
+481,3,20,Male,30.02659498,Class I Obesity,12,Moderate,True,False,False,False,11,Moderate,True,False,False,5,False
+482,3,20,Male,25.59220998,Overweight,4,None-minimal,False,False,False,False,1,None-minimal,False,False,False,2,False
+483,3,21,Female,19.31295201,Normal,12,Moderate,True,False,False,False,5,Mild,False,False,False,11,True
+484,3,20,Female,28.60476495,Overweight,7,Mild,False,False,False,False,8,Mild,False,False,False,5,False
+485,3,20,Male,21.91358025,Normal,10,Moderate,True,False,False,False,6,Mild,False,False,False,6,False
+486,3,21,Male,18.36547291,Underweight,8,Mild,False,False,False,False,5,Mild,False,False,False,7,False
+487,3,22,Female,19.72103697,Normal,13,Moderate,True,False,False,False,10,Moderate,True,False,False,3,False
+488,3,26,Male,23.66143862,Normal,7,Mild,False,False,False,False,4,None-minimal,False,True,True,5,False
+489,3,20,Female,28.40054796,Overweight,4,None-minimal,False,False,True,True,4,None-minimal,False,True,True,2,False
+490,3,20,Female,19.9609375,Normal,2,None-minimal,False,False,False,False,3,None-minimal,False,False,False,8,False
+491,3,20,Male,20.52892163,Normal,2,None-minimal,False,False,False,False,4,None-minimal,False,False,False,8,False
+492,3,20,Male,23.38868656,Normal,8,Mild,False,False,False,False,2,None-minimal,False,False,False,3,False
+493,3,20,Female,18.90359168,Normal,2,None-minimal,False,False,False,False,4,None-minimal,False,False,False,7,False
+494,3,20,Male,23.93898977,Normal,4,None-minimal,False,False,False,False,3,None-minimal,False,False,False,1,False
+495,3,21,Male,24.85795455,Normal,2,None-minimal,False,False,False,False,3,None-minimal,False,False,False,3,False
+496,3,21,Male,23.93948099,Normal,5,Mild,False,False,False,False,7,Mild,False,False,False,8,False
+497,3,20,Male,26.82742078,Overweight,6,Mild,False,False,False,False,11,Moderate,True,False,False,3,False
+498,3,20,Female,20.14797199,Normal,2,None-minimal,False,False,False,False,4,None-minimal,False,True,True,15,True
+499,3,20,Male,19.75308642,Normal,3,None-minimal,False,False,False,False,3,None-minimal,False,False,False,6,False
+500,3,20,Female,22.58270917,Normal,1,None-minimal,False,False,False,False,3,None-minimal,False,False,False,3,False
+501,3,20,Female,20.05385488,Normal,6,Mild,False,False,False,False,4,None-minimal,False,False,False,6,False
+502,3,21,Male,22.5981405,Normal,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,6,False
+503,3,20,Male,23.80869017,Normal,5,Mild,False,False,False,False,2,None-minimal,False,False,False,2,False
+504,3,21,Male,22.46003435,Normal,4,None-minimal,False,False,False,False,6,Mild,False,False,False,9,False
+505,3,20,Male,28.94612476,Overweight,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,6,False
+506,3,28,Male,29.3523545,Overweight,10,Moderate,True,True,False,False,9,Mild,False,False,False,13,True
+507,3,20,Female,20.54988662,Normal,9,Mild,False,False,False,False,2,None-minimal,False,False,False,4,False
+508,3,21,Female,19.84126984,Normal,10,Moderate,True,False,False,False,11,Moderate,True,False,False,13,True
+509,3,20,Male,27.44059917,Overweight,0,None,False,False,False,False,1,None-minimal,False,False,False,0,False
+510,3,20,Male,22.5981405,Normal,14,Moderate,True,False,False,False,7,Mild,False,False,False,8,False
+511,3,21,Male,24.22145329,Normal,2,None-minimal,False,False,False,False,3,None-minimal,False,False,False,4,False
+512,3,20,Male,33.56401384,Class I Obesity,9,Mild,False,False,False,False,8,Mild,False,False,False,4,False
+513,3,21,Female,24.97704316,Normal,13,Moderate,True,False,False,False,17,Severe,True,False,False,2,False
+514,3,22,Male,26.06167931,Overweight,6,Mild,False,False,False,False,2,None-minimal,False,False,False,2,False
+515,3,23,Female,20.66115702,Normal,4,None-minimal,False,False,False,False,5,Mild,False,False,False,3,False
+516,3,21,Female,19.67625461,Normal,3,None-minimal,False,False,False,False,5,Mild,False,False,False,6,False
+517,3,23,Male,21.61281179,Normal,7,Mild,False,False,False,False,8,Mild,False,False,False,5,False
+518,3,20,Male,21.79930796,Normal,0,None,False,False,False,False,0,None-minimal,False,False,False,1,False
+519,3,20,Female,14.88095238,Underweight,11,Moderate,True,False,False,False,13,Moderate,True,False,False,5,False
+520,3,19,Male,24.16326531,Normal,8,Mild,False,False,False,False,8,Mild,False,False,False,3,False
+521,3,22,Male,21.0498179,Normal,20,Severe,True,False,False,False,15,Severe,True,True,True,1,False
+522,3,21,Male,20.0617284,Normal,5,Mild,False,False,False,False,2,None-minimal,False,False,False,5,False
+523,3,20,Male,22.85714286,Normal,2,None-minimal,False,False,False,False,0,None-minimal,False,False,False,7,False
+524,3,21,Female,21.30394858,Normal,9,Mild,True,True,True,False,8,Mild,False,False,False,7,False
+525,3,20,Male,22.67573696,Normal,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,7,False
+526,3,21,Female,,Not Available,4,None-minimal,False,False,False,False,0,None-minimal,False,False,False,8,False
+527,3,19,Female,25.91068435,Overweight,5,Mild,False,False,False,False,4,None-minimal,False,False,False,2,False
+528,3,20,Male,21.51385851,Normal,12,Moderate,True,False,True,False,16,Severe,True,True,False,2,False
+529,3,22,Female,18.96192742,Normal,1,None-minimal,False,False,False,False,2,None-minimal,False,False,False,5,False
+530,3,20,Female,32.02036958,Class I Obesity,3,None-minimal,False,False,False,False,0,None-minimal,False,False,False,5,False
+531,3,21,Male,26.52851035,Overweight,0,None,False,False,False,False,0,None-minimal,False,False,False,3,False
+532,3,21,Male,26.51180407,Overweight,7,Mild,False,False,False,False,11,Moderate,True,False,False,1,False
+533,3,20,Female,21.08281329,Normal,7,Mild,False,False,False,False,10,Moderate,True,False,False,3,False
+534,3,20,Female,21.93634741,Normal,14,Moderate,True,False,False,False,17,Severe,True,False,False,9,False
+535,3,20,Female,28.30385016,Overweight,11,Moderate,True,False,False,False,4,None-minimal,False,False,False,7,False
+536,3,21,Male,25.2493372,Overweight,1,None-minimal,False,False,False,False,4,None-minimal,False,False,False,6,False
+537,3,20,Male,21.20099137,Normal,0,,,,False,False,8,Mild,False,False,False,1,False
+538,3,20,Male,21.63331531,Normal,7,Mild,False,False,False,False,5,Mild,False,False,False,2,False
+539,3,21,Female,23.45856238,Normal,9,Mild,False,False,False,False,9,Mild,False,False,False,10,True
+540,3,20,Female,25.15315023,Overweight,5,Mild,False,False,False,False,18,Severe,True,False,False,8,False
+541,3,20,Female,21.77843524,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,0,False
+542,3,24,Male,29.05328798,Overweight,0,None,False,False,False,False,1,None-minimal,False,False,False,4,False
+543,3,21,Male,21.5349084,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,10,True
+544,3,21,Female,21.97710718,Normal,5,Mild,False,False,True,True,2,None-minimal,False,True,True,1,False
+545,3,21,Male,22.79032897,Normal,15,Moderately severe,True,False,True,True,14,Moderate,True,False,True,10,True
+546,3,22,Male,28.40533756,Overweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,1,False
+547,3,20,Female,23.4375,Normal,9,Mild,False,False,False,False,12,Moderate,True,False,False,10,True
+548,3,22,Male,24.1516725,Normal,7,Mild,False,False,False,False,6,Mild,False,False,False,8,False
+549,3,20,Female,23.14049587,Normal,14,Moderate,True,True,False,True,10,Moderate,True,True,True,7,False
+550,3,20,Female,24.21875,Normal,5,Mild,False,False,False,False,3,None-minimal,False,False,False,8,False
+551,3,20,Male,25.60553633,Overweight,15,Moderately severe,True,True,False,False,10,Moderate,True,False,True,8,False
+552,3,21,Female,23.11111111,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,,
+553,3,21,Female,23.93948099,Normal,7,Mild,False,False,False,False,3,None-minimal,False,False,False,4,False
+554,3,23,Female,19.23356075,Normal,12,Moderate,True,False,False,False,8,Mild,False,False,False,11,True
+555,3,23,Male,25.82644628,Overweight,9,Mild,False,False,False,False,7,Mild,False,False,False,3,False
+556,3,21,Female,,Not Available,4,None-minimal,False,False,True,True,4,None-minimal,False,True,True,2,False
+557,3,22,Female,19.94805977,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,10,True
+558,3,21,Female,21.484375,Normal,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,4,False
+559,3,21,Male,25.59220998,Overweight,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,5,False
+560,3,21,Female,24.97704316,Normal,6,Mild,False,False,False,False,2,None-minimal,False,False,False,7,False
+561,3,21,Female,27.76709812,Overweight,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,2,False
+562,3,21,Male,20.47826661,Normal,6,Mild,False,False,False,False,7,Mild,False,False,False,13,True
+563,3,21,Female,28.125,Overweight,6,Mild,False,False,False,False,6,Mild,False,False,False,6,False
+564,3,22,Female,22.86236854,Normal,0,None,False,False,False,False,0,None-minimal,False,False,False,0,False
+565,3,21,Male,21.30394858,Normal,5,Mild,False,False,False,False,11,Moderate,True,False,False,5,False
+566,3,21,Male,24.05693475,Normal,0,None,False,False,False,False,0,None-minimal,False,False,False,7,False
+567,3,22,Female,23.7332384,Normal,8,Mild,False,False,False,False,6,Mild,False,False,False,7,False
+568,3,21,Female,27.11111111,Overweight,4,None-minimal,False,False,False,False,10,Moderate,True,False,False,7,False
+569,3,22,Female,25.91068435,Overweight,8,Mild,False,False,False,False,3,None-minimal,False,False,False,3,False
+570,3,23,Female,25.78125,Overweight,6,Mild,False,False,False,False,3,None-minimal,False,False,False,4,False
+571,3,23,Female,23.55555556,Normal,3,None-minimal,False,False,False,False,0,None-minimal,False,False,False,3,False
+572,3,22,Female,21.70792339,Normal,11,Moderate,True,True,False,False,14,Moderate,True,False,False,3,False
+573,3,21,Male,26.70362358,Overweight,4,None-minimal,False,False,False,False,1,None-minimal,False,False,False,9,False
+574,3,22,Male,28.07504294,Overweight,1,None-minimal,False,False,False,False,3,None-minimal,False,False,False,10,True
+575,3,22,Male,24.69135802,Normal,9,Mild,True,True,False,False,7,Mild,False,False,False,1,False
+576,3,21,Male,21.91358025,Normal,1,None-minimal,False,False,False,False,4,None-minimal,False,True,False,4,False
+577,3,22,Female,20.76124567,Normal,7,Mild,False,False,False,False,11,Moderate,True,False,False,13,True
+578,3,18,Female,27.40765728,Overweight,3,None-minimal,False,False,False,False,5,Mild,False,False,False,9,False
+579,3,21,Female,15.97881665,Underweight,5,Mild,False,False,False,False,7,Mild,False,False,False,6,False
+580,3,21,Male,18.9370029,Normal,3,None-minimal,False,False,False,False,10,Moderate,True,False,False,0,False
+581,3,21,Male,20.54988662,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,2,False
+582,3,22,Male,23.73866213,Normal,11,Moderate,True,True,False,False,10,Moderate,True,False,False,5,False
+583,3,22,Female,20.71569381,Normal,11,Moderate,True,False,False,False,3,None-minimal,False,False,False,9,False
+584,3,25,Male,26.82742078,Overweight,2,None-minimal,False,False,False,False,2,None-minimal,False,False,False,5,False
+585,3,21,Female,18.49112426,Underweight,5,Mild,False,False,False,False,8,Mild,False,False,False,7,False
+586,3,22,Male,27.4716889,Overweight,1,None-minimal,False,False,False,False,2,None-minimal,False,False,False,9,False
+587,3,21,Female,19.00711355,Normal,5,Mild,False,False,False,False,6,Mild,False,False,False,9,False
+588,3,21,Female,21.88707637,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,4,False
+589,3,21,Male,22.47120876,Normal,2,None-minimal,False,False,False,False,0,None-minimal,False,False,False,2,False
+590,3,21,Male,26.36560303,Overweight,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,6,False
+591,3,21,Female,24.97704316,Normal,5,Mild,False,False,False,False,6,Mild,False,False,False,12,True
+592,3,21,Male,25.40170132,Overweight,9,Mild,False,False,False,False,7,Mild,False,False,False,11,True
+593,3,21,Female,19.72386588,Normal,1,None-minimal,False,False,False,False,0,None-minimal,False,False,False,4,False
+594,3,23,Female,26.6727633,Overweight,6,Mild,False,False,False,False,3,None-minimal,False,False,False,5,False
+595,3,21,Female,18.64534404,Normal,10,Moderate,True,False,True,True,9,Mild,False,True,True,10,True
+596,3,21,Male,24.25867407,Normal,7,Mild,False,False,False,False,5,Mild,False,False,False,1,False
+597,3,20,Male,25.61728395,Overweight,3,None-minimal,False,False,False,False,6,Mild,False,False,False,4,False
+598,3,21,Male,22.54595907,Normal,4,None-minimal,False,False,False,False,0,None-minimal,False,False,False,8,False
+599,3,27,Male,28.07631929,Overweight,5,Mild,False,False,False,False,6,Mild,False,False,False,3,False
+600,3,21,Male,23.10843458,Normal,1,None-minimal,False,False,False,False,4,None-minimal,False,False,False,3,False
+601,3,21,Male,23.87511478,Normal,4,None-minimal,False,False,False,False,0,None-minimal,False,False,False,0,False
+602,3,22,Female,24.48979592,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,True,True,6,False
+603,3,22,Female,26.89767019,Overweight,9,Mild,True,True,False,False,7,Mild,False,True,False,7,False
+604,3,22,Male,24.25867407,Normal,2,None-minimal,False,False,False,False,2,None-minimal,False,False,False,3,False
+605,3,23,Female,25.47666009,Overweight,6,Mild,False,False,True,False,5,Mild,False,False,False,9,False
+606,3,21,Female,27.63605442,Overweight,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,3,False
+607,3,21,Female,17.96875,Underweight,9,Mild,False,False,True,True,5,Mild,False,True,True,9,False
+608,4,23,Male,24.33747972,Normal,4,None-minimal,False,False,True,True,2,None-minimal,False,False,False,4,False
+609,4,22,Female,22.265625,Normal,6,Mild,False,False,False,False,5,Mild,False,False,False,3,False
+610,4,22,Female,22.27972457,Normal,8,Mild,False,False,False,False,8,Mild,False,False,False,7,False
+611,4,21,Female,19.84126984,Normal,7,Mild,False,False,False,False,11,Moderate,True,False,False,9,False
+612,4,24,Female,19.97918835,Normal,13,Moderate,True,False,False,False,13,Moderate,True,False,False,10,True
+613,4,21,Male,27.76342975,Overweight,5,Mild,False,False,False,False,5,Mild,False,False,False,11,True
+614,4,31,Female,23.23345618,Normal,7,Mild,False,False,False,False,4,None-minimal,False,False,False,6,False
+615,4,22,Male,19.88385305,Normal,2,None-minimal,False,False,False,False,4,None-minimal,False,False,False,9,False
+616,4,21,Female,21.22788762,Normal,7,Mild,False,False,False,False,8,Mild,False,False,False,10,True
+617,4,21,Female,22.86236854,Normal,7,Mild,False,False,False,False,8,Mild,False,False,False,9,False
+618,4,21,Female,19.46803397,Normal,9,Mild,False,False,False,False,6,Mild,False,False,False,6,False
+619,4,21,Male,22.72440348,Normal,1,None-minimal,False,False,False,False,1,None-minimal,False,True,True,4,False
+620,4,21,Female,21.21831719,Normal,7,Mild,False,False,False,False,7,Mild,False,False,False,3,False
+621,4,21,Male,27.18089991,Overweight,4,None-minimal,False,False,False,False,7,Mild,False,False,False,1,False
+622,4,21,Female,18.20664543,Underweight,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,5,False
+623,4,21,Male,23.40750913,Normal,4,None-minimal,False,False,False,False,6,Mild,False,False,False,12,True
+624,4,21,Female,23.05456246,Normal,11,Moderate,True,False,False,False,5,Mild,False,False,False,9,False
+625,4,21,Female,18.21832243,Underweight,15,Moderately severe,True,False,True,False,16,Severe,True,False,True,16,True
+626,4,22,Female,19.31295201,Normal,6,Mild,False,False,False,False,11,Moderate,True,False,False,7,False
+627,4,21,Male,20.74755019,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,9,False
+628,4,21,Male,24.50894577,Normal,3,None-minimal,False,False,False,False,5,Mild,False,False,False,2,False
+629,4,21,Female,20.56932966,Normal,4,None-minimal,False,False,False,False,8,Mild,False,False,False,2,False
+630,4,21,Male,25.2493372,Overweight,18,Moderately severe,True,False,True,True,14,Moderate,True,True,True,7,False
+631,4,22,Female,22.14532872,Normal,12,Moderate,True,False,False,True,1,None-minimal,False,False,False,12,True
+632,4,22,Female,19.48696145,Normal,3,None-minimal,False,False,False,False,5,Mild,False,False,False,11,True
+633,4,22,Male,23.58983547,Normal,10,Moderate,True,False,False,False,6,Mild,False,False,False,1,False
+634,4,21,Female,20.2812331,Normal,8,Mild,False,False,False,False,9,Mild,False,False,False,8,False
+635,4,22,Female,24.45606342,Normal,0,None,False,False,False,False,0,None-minimal,False,False,False,0,False
+636,4,23,Male,24.83564646,Normal,3,None-minimal,False,False,False,False,0,None-minimal,False,False,False,2,False
+637,4,22,Male,23.7953599,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,11,True
+638,4,22,Male,27.28174603,Overweight,2,None-minimal,False,False,False,False,0,None-minimal,False,False,False,6,False
+639,4,24,Female,29.90302875,Overweight,7,Mild,False,False,False,False,3,None-minimal,False,False,False,14,True
+640,4,22,Female,19.53125,Normal,8,Mild,False,False,False,False,8,Mild,False,False,False,6,False
+641,4,21,Female,23.53304271,Normal,10,Moderate,True,False,True,False,9,Mild,False,True,False,9,False
+642,4,22,Female,19.15708812,Normal,4,None-minimal,False,False,False,False,5,Mild,False,False,False,3,False
+643,4,21,Male,22.49134948,Normal,10,Moderate,True,False,False,False,11,Moderate,True,False,False,12,True
+644,4,24,Male,27.45865421,Overweight,7,Mild,False,False,False,False,2,None-minimal,False,False,False,8,False
+645,4,21,Female,23.52941176,Normal,10,Moderate,True,False,False,False,6,Mild,False,False,False,7,False
+646,4,21,Female,19.921875,Normal,12,Moderate,True,False,True,True,8,Mild,False,True,False,3,False
+647,4,21,Female,21.3577956,Normal,5,Mild,False,False,True,True,4,None-minimal,False,False,False,14,True
+648,4,21,Male,23.38868656,Normal,0,None,False,False,False,False,0,None-minimal,False,False,False,2,False
+649,4,22,Female,,Not Available,11,Moderate,True,False,True,True,6,Mild,False,True,True,10,True
+650,4,22,Male,28.04281659,Overweight,3,None-minimal,False,False,False,False,5,Mild,False,False,False,4,False
+651,4,21,Female,18.33910035,Underweight,5,Mild,False,False,False,False,6,Mild,False,False,False,7,False
+652,4,21,Female,22.43230252,Normal,3,None-minimal,False,False,False,False,0,None-minimal,False,True,True,5,False
+653,4,22,Female,27.51338489,Overweight,7,Mild,False,False,False,False,9,Mild,False,False,False,4,False
+654,4,21,Female,18.59012493,Normal,5,Mild,False,False,False,False,4,None-minimal,False,False,False,7,False
+655,4,21,Male,25.51020408,Overweight,11,Moderate,True,False,False,False,7,Mild,False,False,False,8,False
+656,4,22,Female,19.1953028,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,8,False
+657,4,22,Female,20.9572742,Normal,7,Mild,False,False,True,True,11,Moderate,True,True,True,12,True
+658,4,25,Male,24.41927902,Normal,2,None-minimal,False,False,False,False,1,None-minimal,False,False,False,6,False
+659,4,21,Male,25.94548396,Overweight,2,None-minimal,False,False,False,False,2,None-minimal,False,False,False,8,False
+660,4,24,Female,29.73390041,Overweight,6,Mild,False,False,False,False,3,None-minimal,False,False,False,9,False
+661,4,22,Male,24.11150746,Normal,9,Mild,False,False,False,False,10,Moderate,True,False,False,3,False
+662,4,22,Male,26.12244898,Overweight,13,Moderate,True,False,True,False,11,Moderate,True,True,True,2,False
+663,4,21,Male,19.0194421,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,5,False
+664,4,21,Male,28.03792346,Overweight,6,Mild,False,False,False,False,8,Mild,False,False,False,10,True
+665,4,21,Male,18.39067451,Underweight,7,Mild,False,False,False,False,7,Mild,False,False,False,0,False
+666,4,21,Male,19.48696145,Normal,0,None,False,False,True,True,0,None-minimal,False,False,False,4,False
+667,4,21,Female,24.91990032,Normal,6,Mild,False,False,False,False,5,Mild,False,False,False,7,False
+668,4,21,Female,23.71184463,Normal,9,Mild,False,False,False,False,8,Mild,False,False,False,10,True
+669,4,22,Female,18.42403628,Underweight,1,None-minimal,False,False,False,False,3,None-minimal,False,False,False,4,False
+670,4,22,Female,27.23922448,Overweight,7,Mild,True,True,False,False,10,Moderate,True,False,False,5,False
+671,4,22,Female,25.21735858,Overweight,15,Moderately severe,True,False,False,False,16,Severe,True,False,False,10,True
+672,4,21,Female,21.50188649,Normal,0,None,False,False,False,False,2,None-minimal,False,False,False,1,False
+673,4,22,Male,24.91349481,Normal,3,None-minimal,False,False,False,False,7,Mild,False,False,False,3,False
+674,4,26,Female,23.38435374,Normal,8,Mild,False,False,False,False,9,Mild,False,True,False,11,True
+675,4,21,Female,22.98539751,Normal,3,None-minimal,False,False,True,True,1,None-minimal,False,False,False,4,False
+676,4,21,Female,24.8357635,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,3,False
+677,4,22,Female,26.29172382,Overweight,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,9,False
+678,4,21,Female,21.23057202,Normal,8,Mild,False,False,False,False,6,Mild,False,False,False,9,False
+679,4,21,Female,24.21875,Normal,5,Mild,False,False,False,False,8,Mild,False,False,False,4,False
+680,4,21,Male,26.98961938,Overweight,5,Mild,False,False,False,False,5,Mild,False,False,False,4,False
+681,4,22,Female,32.03125,Class I Obesity,17,Moderately severe,True,True,True,False,13,Moderate,True,True,False,5,False
+682,4,21,Male,27.63605442,Overweight,12,Moderate,True,False,False,False,7,Mild,False,False,False,9,False
+683,4,22,Male,28.65013774,Overweight,3,None-minimal,False,False,False,False,2,None-minimal,False,False,False,2,False
+684,4,22,Male,19.81767737,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,7,False
+685,4,22,Female,22.83737024,Normal,1,None-minimal,False,False,False,False,0,None-minimal,False,False,False,6,False
+686,4,21,Male,23.1206236,Normal,17,Moderately severe,True,True,False,False,12,Moderate,True,False,False,9,False
+687,4,22,Female,24.38652644,Normal,9,Mild,False,False,False,False,10,Moderate,True,False,False,6,False
+688,4,22,Female,22.86236854,Normal,8,Mild,False,False,False,False,9,Mild,False,False,False,5,False
+689,4,21,Female,23.23345618,Normal,8,Mild,False,False,False,False,14,Moderate,True,False,False,11,True
+690,4,22,Female,22.05170497,Normal,14,Moderate,True,False,False,False,11,Moderate,True,False,False,10,True
+691,4,20,Female,22.72043837,Normal,11,Moderate,True,False,False,False,16,Severe,True,False,False,2,False
+692,4,21,Male,22.83950617,Normal,4,None-minimal,False,False,False,False,5,Mild,False,False,False,5,False
+693,4,21,Male,25.46938776,Overweight,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,4,False
+694,4,21,Male,23.58983547,Normal,7,Mild,False,False,False,False,9,Mild,False,False,False,9,False
+695,4,21,Female,19.57168128,Normal,10,Moderate,True,False,False,False,17,Severe,True,False,False,6,False
+696,4,20,Female,19.97918835,Normal,8,Mild,False,False,False,False,8,Mild,False,False,False,3,False
+697,4,23,Female,27.54820937,Overweight,8,Mild,False,False,False,False,9,Mild,False,False,False,5,False
+698,4,21,Female,20.06095444,Normal,4,None-minimal,False,False,False,False,1,None-minimal,False,False,False,2,False
+699,4,21,Female,17.7154195,Underweight,10,Moderate,True,False,False,False,6,Mild,False,False,False,2,False
+700,4,22,Male,24.85907356,Normal,13,Moderate,True,False,False,False,8,Mild,False,False,False,11,True
+701,4,21,Male,21.5349084,Normal,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,4,False
+702,4,22,Female,19.94805977,Normal,6,Mild,False,False,,,0,None-minimal,,,False,4,False
+703,4,21,Male,26.57589059,Overweight,2,None-minimal,False,False,False,False,0,None-minimal,False,False,False,8,False
+704,4,22,Male,23.14814815,Normal,5,Mild,False,False,False,False,4,None-minimal,False,False,False,0,False
+705,4,21,Male,29.0687733,Overweight,4,None-minimal,False,False,False,False,5,Mild,False,False,False,2,False
+706,4,21,Male,28.73174689,Overweight,8,Mild,False,False,False,False,4,None-minimal,False,False,False,6,False
+707,4,21,Female,21.85223725,Normal,8,Mild,False,False,False,False,6,Mild,False,False,False,18,True
+708,4,21,Female,29.38467611,Overweight,7,Mild,False,False,False,False,6,Mild,False,False,False,6,False
+709,4,21,Female,25.25951557,Overweight,11,Moderate,True,False,False,False,8,Mild,False,False,False,16,True
+710,4,21,Female,16.61326688,Underweight,6,Mild,False,False,False,False,8,Mild,False,True,False,2,False
+711,4,21,Male,26.30943113,Overweight,10,Moderate,True,False,False,False,12,Moderate,True,False,False,6,False
+712,4,21,Male,26.06167931,Overweight,2,None-minimal,False,False,False,False,2,None-minimal,False,False,False,2,False
+713,4,22,Male,24.22145329,Normal,2,None-minimal,False,False,False,False,0,None-minimal,False,False,False,6,False
+714,4,21,Male,22.03856749,Normal,3,None-minimal,False,False,False,False,5,Mild,False,False,False,8,False
+715,4,21,Male,21.84700852,Normal,8,Mild,True,True,False,False,5,Mild,False,False,False,5,False
+716,4,22,Male,25.82644628,Overweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,4,False
+717,4,21,Female,26.953125,Overweight,13,Moderate,True,False,True,False,9,Mild,False,False,False,12,True
+718,4,21,Female,24.03460984,Normal,14,Moderate,True,False,False,False,8,Mild,False,False,False,4,False
+719,4,22,Female,25.88757396,Overweight,6,Mild,False,False,False,False,7,Mild,False,False,False,2,False
+720,4,21,Male,23.7654321,Normal,4,None-minimal,False,False,False,False,8,Mild,False,False,False,1,False
+721,4,21,Male,24.22145329,Normal,10,Moderate,True,False,True,False,2,None-minimal,False,True,True,4,False
+722,4,21,Female,23.61275089,Normal,9,Mild,False,False,False,False,7,Mild,False,False,False,9,False
+723,4,21,Female,24.02380867,Normal,13,Moderate,True,True,False,False,9,Mild,False,False,False,10,True
+724,4,23,Female,22.58270917,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,4,False
+725,4,22,Male,22.77318641,Normal,15,Moderately severe,True,True,True,True,21,Severe,True,True,True,13,True
+726,4,21,Female,24.43518667,Normal,18,Moderately severe,True,False,False,False,7,Mild,False,False,False,9,False
+727,4,22,Male,24.03170937,Normal,4,None-minimal,False,False,False,False,0,None-minimal,False,False,False,6,False
+728,4,21,Male,24.16326531,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,5,False
+729,4,24,Male,26.85185185,Overweight,11,Moderate,True,False,False,False,7,Mild,False,False,False,8,False
+730,4,22,Male,25.66115203,Overweight,10,Moderate,True,False,False,False,3,None-minimal,False,False,False,10,True
+731,4,22,Female,22.58270917,Normal,4,None-minimal,False,False,False,False,6,Mild,False,False,False,6,False
+732,4,22,Female,23.01117686,Normal,3,None-minimal,False,False,False,False,6,Mild,False,False,False,7,False
+733,4,22,Female,21.2585034,Normal,5,Mild,False,False,False,False,3,None-minimal,False,False,False,5,False
+734,4,22,Male,23.78121284,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,7,False
+735,4,22,Female,22.7189744,Normal,3,None-minimal,False,False,False,False,5,Mild,False,False,False,5,False
+736,4,26,Male,21.85727788,Normal,3,None-minimal,False,False,False,False,1,None-minimal,False,False,False,4,False
+737,4,22,Female,31.60321237,Class I Obesity,5,Mild,False,False,False,False,2,None-minimal,False,False,False,9,False
+738,4,22,Female,24.55775234,Normal,4,None-minimal,False,False,True,False,13,Moderate,True,True,True,4,False
+739,4,21,Male,25.2493372,Overweight,4,None-minimal,True,True,False,False,2,None-minimal,False,False,False,4,False
+740,4,21,Male,24.67550027,Normal,16,Moderately severe,True,True,True,True,13,Moderate,True,True,True,9,False
+741,4,22,Male,24.22022684,Normal,2,None-minimal,False,False,False,False,4,None-minimal,False,False,False,6,False
+742,4,22,Male,25.61728395,Overweight,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,5,False
+743,4,30,Male,24.69135802,Normal,5,Mild,False,False,False,False,8,Mild,False,False,False,3,False
+744,4,22,Female,21.71925011,Normal,0,None,False,False,False,False,0,None-minimal,False,False,False,4,False
+745,4,23,Male,23.59700421,Normal,7,Mild,False,False,False,False,7,Mild,False,False,False,9,False
+746,4,22,Female,19.72318339,Normal,3,None-minimal,False,False,False,False,3,None-minimal,False,False,False,1,False
+747,4,22,Female,22.23098713,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,5,False
+748,4,22,Male,27.16049383,Overweight,0,None,False,False,False,False,1,None-minimal,False,False,False,6,False
+749,4,22,Female,23.7332384,Normal,15,Moderately severe,True,True,True,True,17,Severe,True,False,False,19,True
+750,4,23,Male,28.40533756,Overweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,2,False
+751,4,24,Male,21.10726644,Normal,1,None-minimal,False,False,False,False,6,Mild,False,False,False,5,False
+752,4,23,Female,23.1206236,Normal,1,None-minimal,False,False,False,False,4,None-minimal,False,False,False,0,False
+753,4,23,Female,20.81165453,Normal,1,None-minimal,False,False,False,False,3,None-minimal,False,False,False,3,False
+754,4,22,Female,24.87771968,Normal,6,Mild,False,False,False,False,0,None-minimal,False,False,False,5,False
+755,4,22,Female,25.71166208,Overweight,9,Mild,False,False,False,False,16,Severe,True,True,False,2,False
+756,4,23,Male,29.05475207,Overweight,6,Mild,False,False,False,False,6,Mild,False,False,False,6,False
+757,4,22,Male,26.2345679,Overweight,4,None-minimal,False,False,False,False,1,None-minimal,False,False,False,5,False
+758,4,22,Female,18.73278237,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,4,False
+759,4,24,Female,23.93606231,Normal,5,Mild,False,False,False,False,5,Mild,False,False,False,4,False
+760,4,22,Female,28.08163265,Overweight,11,Moderate,True,False,False,False,7,Mild,False,False,False,9,False
+761,4,22,Female,24.91990032,Normal,24,Severe,True,True,False,False,21,Severe,True,False,False,19,True
+762,4,22,Female,31.3364378,Class I Obesity,8,Mild,False,False,False,False,13,Moderate,True,False,False,10,True
+763,4,22,Male,22.46003435,Normal,4,None-minimal,False,False,False,False,4,None-minimal,False,False,False,0,False
+764,4,23,Male,23.14814815,Normal,3,None-minimal,False,False,False,False,7,Mild,False,False,False,6,False
+765,4,24,Male,28.37370242,Overweight,9,Mild,False,False,True,True,12,Moderate,True,False,False,12,True
+766,4,23,Male,17.05617651,Underweight,7,Mild,False,False,False,False,4,None-minimal,False,False,False,6,False
+767,4,24,Female,28.08626033,Overweight,3,None-minimal,False,False,False,False,4,None-minimal,False,False,False,3,False
+768,4,23,Female,25.29937595,Overweight,9,Mild,False,False,False,False,9,Mild,False,False,False,8,False
+769,4,22,Female,26.14268848,Overweight,13,Moderate,True,False,True,True,7,Mild,False,False,False,3,False
+770,4,22,Male,27.77031264,Overweight,8,Mild,False,False,False,False,2,None-minimal,False,False,False,5,False
+771,4,21,Male,27.17310162,Overweight,7,Mild,False,False,False,False,1,None-minimal,False,False,False,5,False
+772,4,22,Female,22.03856749,Normal,6,Mild,False,False,False,False,5,Mild,False,False,False,3,False
+773,4,23,Male,22.47120876,Normal,5,Mild,False,False,False,False,7,Mild,False,False,False,9,False
+774,4,22,Female,18.06616734,Underweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,4,False
+775,4,23,Female,20.2020202,Normal,2,None-minimal,False,False,False,False,4,None-minimal,False,False,False,4,False
+776,4,22,Male,26.21882086,Overweight,5,Mild,False,False,False,False,8,Mild,False,False,False,1,False
+777,4,23,Male,28.40818411,Overweight,1,None-minimal,False,False,False,False,1,None-minimal,False,False,False,3,False
+778,4,22,Male,25.72755521,Overweight,6,Mild,False,False,False,False,4,None-minimal,False,False,False,9,False
+779,4,24,Female,21.09619051,Normal,6,Mild,False,False,False,False,1,None-minimal,False,False,False,3,False
+780,4,22,Male,25.30864198,Overweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,3,False
+781,4,22,Male,22.72043837,Normal,2,None-minimal,False,False,False,False,5,Mild,False,False,False,4,False
+782,4,22,Female,23.03316776,Normal,17,Moderately severe,True,False,False,False,19,Severe,True,False,False,15,True
+783,4,22,Male,22.5981405,Normal,6,Mild,False,False,False,False,6,Mild,False,False,False,0,False
