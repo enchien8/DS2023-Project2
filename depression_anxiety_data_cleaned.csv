@@ -406,7 +406,7 @@ id,school_year,age,gender,bmi,who_bmi,phq_score,depression_severity,depressivene
 405,2,19,Male,19.68459483,Normal,8,Mild,True,True,True,False,7,Mild,False,True,False,1,False
 406,2,19,Female,22.48132907,Normal,11,Moderate,True,True,False,False,0,None-minimal,,False,True,0,False
 407,2,21,Male,26.57589059,Overweight,4,None-minimal,False,False,False,False,6,Mild,False,False,False,3,False
-408,2,21,Female,33.05785124,Class I Obesity,20,Severe,True,False,False,False,16,Severe,True,False,False,31,True
+408,2,21,Female,33.05785124,Class I Obesity,20,Severe,True,False,False,False,16,Severe,True,False,False,,True
 409,2,19,Female,19.70553242,Normal,9,Mild,False,False,False,False,9,Mild,False,False,False,11,True
 410,2,23,Female,23.4375,Normal,7,Mild,False,False,True,True,4,None-minimal,False,False,False,4,False
 411,2,19,Female,21.75546853,Normal,8,Mild,False,False,False,False,7,Mild,False,False,False,3,False
@@ -425,7 +425,7 @@ id,school_year,age,gender,bmi,who_bmi,phq_score,depression_severity,depressivene
 424,2,19,Male,24.69135802,Normal,5,Mild,False,False,False,False,2,None-minimal,False,False,False,5,False
 425,2,21,Female,20.76124567,Normal,8,Mild,False,False,False,False,13,Moderate,True,False,False,4,False
 426,2,19,Male,25.46938776,Overweight,5,Mild,False,False,False,False,1,None-minimal,False,False,False,8,False
-427,2,19,Male,23.88946281,Normal,10,Moderate,True,True,True,True,8,Mild,False,False,False,32,True
+427,2,19,Male,23.88946281,Normal,10,Moderate,True,True,True,True,8,Mild,False,False,False,,True
 428,2,19,Male,26.98961938,Overweight,5,Mild,False,False,False,False,5,Mild,False,False,False,6,False
 429,2,20,Male,19.57168128,Normal,7,Mild,False,False,False,False,12,Moderate,True,False,False,14,True
 430,2,20,Male,23.26869806,Normal,9,Mild,False,False,False,False,4,None-minimal,False,False,False,0,False
