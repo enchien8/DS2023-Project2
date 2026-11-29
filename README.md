@@ -16,12 +16,14 @@ Higher PHQ-9 symptom score bands went with higher median daytime sleepiness in t
 
 In VS Code or Jupyter, open **Dashboard.ipynb** from the repository folder, select the project Python environment, and choose **Run All**.
 
-For the standalone browser view, run these commands from the repository directory:
+For the standalone browser view, create the project environment once with `python3 -m venv .venv`. Then run these commands from the repository directory:
 
 ```sh
-python -m pip install -r requirements.txt
-voila Dashboard.ipynb
+./.venv/bin/python -m pip install -r requirements.txt
+./.venv/bin/python -m voila Dashboard.ipynb
 ```
+
+Using the project interpreter keeps Voilà and its Python kernel in the same environment. If port 8866 is already in use, stop the earlier server with **Ctrl+C** or launch with `--port=8867`.
 
 The dashboard opens on **Overview**, with the study context and static charts. Select **Explore data** or **Explore** in the navigation to use one interactive chart at a time. In **Student groups**, use **Compare by** to switch between university years and gender. In **Anxiety**, choose a density heatmap, individual points, or PHQ-9 by GAD-7 score band. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
 
