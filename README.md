@@ -1,0 +1,31 @@
+# Student Depression Analytics
+
+Ethan Chien, Will Choi, Rachel Yi, Diana Wang, and Maggie Lin
+
+Higher PHQ-9 symptom score bands went with higher median daytime sleepiness in this sample of University of Lahore undergraduates. The dashboard lets viewers compare the underlying distributions, explore whether patterns persist within selected groups, and compare reported diagnosis and treatment.
+
+| Submission item | File |
+|---|---|
+| Voilà dashboard | [Dashboard.ipynb](Dashboard.ipynb) |
+| Presentation slides | [Presentation.pdf](Presentation.pdf) · [Python source](Presentation.py) |
+| Draft infographic | [Infographic-draft.pdf](Infographic-draft.pdf) · [Python source](Infographic.py) |
+| Graph explanations and a timed walkthrough | [Presenter guide](Presenter-guide.md) |
+
+## Run locally
+
+From the repository directory, in a Python environment:
+
+```sh
+python -m pip install -r requirements.txt
+voila Dashboard.ipynb
+```
+
+The dashboard opens on **About**. Select **Explore data** to use one chart at a time. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
+
+## Binder deployment
+
+Binder requires a publicly readable GitHub repository. Publish the dashboard notebook, requirements, and cleaned data needed by the notebook to an approved public repository. On Binder, use the URL path `voila/render/Dashboard.ipynb`. Confirm that the page loads and the controls respond before submitting the address. [Official Binder instructions](https://mybinder.readthedocs.io/en/latest/examples/sample_repos.html#interactive-dashboard-from-notebook-with-voila)
+
+## Source
+
+The notebook uses the supplied cleaned version of [Depression and Anxiety Data](https://www.kaggle.com/datasets/shahzadahmad0402/depression-and-anxiety-data). One row represents one student. Results are descriptive and apply to the sample.
