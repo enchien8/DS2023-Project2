@@ -15,7 +15,7 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 | 0:00–0:45 | 1 · Student Depression Analytics | State the question and preview the main finding | Speaker 1 |
 | 0:45–2:00 | 2 · About one in four scored 10+ on the PHQ-9 | Read the histogram and explain the screening threshold | Speaker 1 |
 | 2:00–3:00 | 3 · Four questions guide the exploration | Describe what a viewer can accomplish in About and Explore | Speaker 2 |
-| 3:00–4:30 | 4 · PHQ-9 score distributions overlap by year | Read two boxes, then show **Median and IQR** if time allows | Speaker 2 |
+| 3:00–4:30 | 4 · PHQ-9 score distributions overlap by year | Read two boxes, then show **Median and middle half** if time allows | Speaker 2 |
 | 4:30–7:30 | 5 · Anxiety and depression scores move together | Run the full sample → Year 2 male subgroup → reset demo | Speaker 3 |
 | 7:30–9:45 | 6 · Sleepiness and care by PHQ-9 band | Compare sleepiness bands and read one care numerator and denominator | Speaker 4 |
 | 9:45–11:30 | 7 · Typical sleepiness rose across PHQ-9 bands | Show the infographic and read two interval endpoints | Speaker 5 |
@@ -47,7 +47,7 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 
 > Here the horizontal axis shows Years 1 through 4 of university, and the vertical axis shows PHQ-9 scores. The line inside a box is the median. The box runs from the 25th to the 75th percentile, so it contains the middle half of scores. Year 1 has a median of 7 and a middle half from 4 to 10. Year 3 has a median of 5 and a middle half from 3 to 9. You can see a difference in the centers, and you can also see that the middle halves overlap substantially. The year labels count the students in each group. These are comparisons among year groups at the time of the survey.
 
-**If demonstrating:** In **Explore data → Student groups**, leave **Compare by** on **University year** and change **View** to **Median and IQR**. The plot now emphasizes the dot for the median and the line for the middle half. Leave **Gender** at **All genders** for the numbers shown on the slide. To compare gender on the same chart, switch **Compare by** to **Gender**. That pauses the gender filter and lets you select a university year.
+**If demonstrating:** In **Explore data → Student groups**, leave **Compare by** on **University year** and change **View** to **Median and middle half**. The plot now emphasizes the dot for the median and the line for the middle half. Leave **Gender** at **All genders** for the numbers shown on the slide. To compare gender on the same chart, switch **Compare by** to **Gender**. That pauses the gender filter and lets you select a university year.
 
 **Transition:** “Year alone gives us an incomplete picture. Next we’ll look at a different question within one specific year and gender group.”
 
@@ -74,7 +74,7 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 >
 > The right side answers a different question. Read each row as a PHQ-9 band and each point as the percentage who answered yes to one outcome. In the 15+ group, 14 out of 54 reported a depression diagnosis, about 26%. Twelve out of 54 reported treatment, about 22%. The labels give the count and denominator for each response. Some students may appear in both measures, and the survey gives us limited information about how the two responses relate.
 
-**Live move:** Open **Sleepiness** with the filters reset, then switch between **Boxplot** and **Median and IQR**. Open **Reported care**, select **Treatment**, and read the 15+ point. Return to **Both** if asked to compare within a band.
+**Live move:** Open **Sleepiness** with the filters reset, then switch between **Boxplot** and **Median and middle half**. Open **Reported care**, select **Treatment**, and read the 15+ point. Return to **Both** if asked to compare within a band.
 
 **Why reset between tabs?** The filters persist. The Year 2 male selection has 2 valid Epworth scores in the zero band and 5 in the 15+ band. The headline values describe the full sample.
 
@@ -101,9 +101,9 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 | About · PHQ-9 histogram | Bars at integer scores, with height giving student counts. Color highlights the 10+ range. | The most common score was 4. The threshold splits the distribution at 10. | Read counts from the vertical axis and the 24.8% from its printed summary. |
 | About · PHQ-9 and GAD-7 | A grid of score pairs, with color intensity showing count. | The higher PHQ-9 scores tend to occur at higher GAD-7 scores, with dispersion. | This view describes all 783 pairs. Read rho alongside the pattern. |
 | About · Epworth medians | One dot per band, with vertical position giving the median and a label giving valid n. | The first two bands tie at 4 and the last band reaches 10. | Open Sleepiness to see the spread that the median summary leaves out. |
-| Explore A · PHQ-9 by university year | Four distributions share one score scale. Boxes compare the center and middle half. | Years 1 and 2 both have median 7. Year 3 has median 5, with substantial overlap. | **Gender** changes the records. **Median and IQR** emphasizes the summary. The year filter pauses here. |
+| Explore A · PHQ-9 by university year | Four distributions share one score scale. Boxes compare the center and middle half. | Years 1 and 2 both have median 7. Year 3 has median 5, with substantial overlap. | **Gender** changes the records. **Median and middle half** emphasizes the summary. The year filter pauses here. |
 | Explore B · Anxiety | Heatmap cells count repeated pairs. The alternate point view shows locations of individual score pairs. | Full sample ρ = 0.65. The demo selection gives ρ = 0.47. | **University year** and **Gender** change the records. Compare count legends when the scale changes. |
-| Explore C · Sleepiness | The bands are ordered by PHQ-9. Vertical position shows Epworth points. | Compare the location and overlap of the boxes and note the smaller extreme groups. | Both filters apply. Swap between the boxplot and **Median and IQR** depending on the comparison. |
+| Explore C · Sleepiness | The bands are ordered by PHQ-9. Vertical position shows Epworth points. | Compare the location and overlap of the boxes and note the smaller extreme groups. | Both filters apply. Swap between the boxplot and **Median and middle half** depending on the comparison. |
 | Explore D · Reported care | Positions on a common 0–100% scale show rates. Circles and squares distinguish the outcomes. | Read the percentages with their yes counts and valid denominators. | Both filters apply. The outcome dropdown shows diagnosis, treatment, or both. |
 | Infographic · Epworth median and middle half | Each row is a PHQ-9 band. The horizontal dot position is the median and the line joins the quartiles. | Compare the five medians and look at where the quartile intervals overlap. | The printed group sizes and sample context let the figure stand on its own. |
 
