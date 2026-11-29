@@ -23,7 +23,7 @@ python -m pip install -r requirements.txt
 voila Dashboard.ipynb
 ```
 
-The dashboard opens on **About**. Select **Explore data** to use one chart at a time. In **Student groups**, use **Compare by** to switch between university years and gender. In **Anxiety**, choose a density heatmap, individual points, or PHQ-9 by GAD-7 score band. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
+The dashboard opens on **Overview**, with the study context and static charts. Select **Explore data** or **Explore** in the navigation to use one interactive chart at a time. In **Student groups**, use **Compare by** to switch between university years and gender. In **Anxiety**, choose a density heatmap, individual points, or PHQ-9 by GAD-7 score band. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
 
 ## Binder deployment
 
