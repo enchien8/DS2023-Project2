@@ -47,7 +47,7 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 
 > Here the horizontal axis shows Years 1 through 4 of university, and the vertical axis shows PHQ-9 scores. The line inside a box is the median. The box runs from the 25th to the 75th percentile, so it contains the middle half of scores. Year 1 has a median of 7 and a middle half from 4 to 10. Year 3 has a median of 5 and a middle half from 3 to 9. You can see a difference in the centers, and you can also see that the middle halves overlap substantially. The year labels count the students in each group. These are comparisons among year groups at the time of the survey.
 
-**If demonstrating:** In **Explore data → University year**, change **View** to **Median and IQR**. The plot now emphasizes the dot for the median and the line for the middle half. Leave **Gender** at **All genders** for the numbers shown on the slide.
+**If demonstrating:** In **Explore data → Student groups**, leave **Compare by** on **University year** and change **View** to **Median and IQR**. The plot now emphasizes the dot for the median and the line for the middle half. Leave **Gender** at **All genders** for the numbers shown on the slide. To compare gender on the same chart, switch **Compare by** to **Gender**. That pauses the gender filter and lets you select a university year.
 
 **Transition:** “Year alone gives us an incomplete picture. Next we’ll look at a different question within one specific year and gender group.”
 

@@ -14,14 +14,16 @@ Higher PHQ-9 symptom score bands went with higher median daytime sleepiness in t
 
 ## Run locally
 
-From the repository directory, in a Python environment:
+In VS Code or Jupyter, open **Dashboard.ipynb** from the repository folder, select the project Python environment, and choose **Run All**.
+
+For the standalone browser view, run these commands from the repository directory:
 
 ```sh
 python -m pip install -r requirements.txt
 voila Dashboard.ipynb
 ```
 
-The dashboard opens on **About**. Select **Explore data** to use one chart at a time. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
+The dashboard opens on **About**. Select **Explore data** to use one chart at a time. In **Student groups**, use **Compare by** to switch between university years and gender. In **Anxiety**, choose a density heatmap, individual points, or PHQ-9 by GAD-7 score band. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
 
 ## Binder deployment
 
