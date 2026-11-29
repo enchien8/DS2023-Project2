@@ -10,6 +10,7 @@ Higher PHQ-9 symptom score bands went with higher median daytime sleepiness in t
 | Presentation slides | [Presentation.pdf](Presentation.pdf) · [Python source](Presentation.py) |
 | Draft infographic | [Infographic-draft.pdf](Infographic-draft.pdf) · [Python source](Infographic.py) |
 | Graph explanations and a timed walkthrough | [Presenter guide](Presenter-guide.md) |
+| Evidence, reusable figures, and authoring notes | [Presentation reference notebook](Project2-Presentation-Reference.ipynb) |
 
 ## Run locally
 
