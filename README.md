@@ -4,8 +4,6 @@ Ethan Chien, Will Choi, Rachel Yi, Diana Wang, and Maggie Lin
 
 Higher PHQ-9 symptom score bands went with higher median daytime sleepiness in this sample of University of Lahore undergraduates. The dashboard lets viewers compare the underlying distributions, explore whether patterns persist within selected groups, and compare reported diagnosis and treatment.
 
-**PHQ-9 grouping:** The project label **Severe (15+)** combines scores of 15–19 and 20–27 for comparison.
-
 | Submission item | File |
 |---|---|
 | Voilà dashboard | [Dashboard.ipynb](Dashboard.ipynb) |
@@ -13,6 +11,16 @@ Higher PHQ-9 symptom score bands went with higher median daytime sleepiness in t
 | Draft infographic | [Infographic-draft.pdf](Infographic-draft.pdf) · [Python source](Infographic.py) |
 | Graph explanations and a timed walkthrough | [Presenter guide](Presenter-guide.md) |
 | Evidence, reusable figures, and authoring notes | [Presentation reference notebook](Project2-Presentation-Reference.ipynb) |
+
+## Questionnaire names
+
+| Questionnaire | Score label | Range |
+|---|---|---:|
+| Patient Health Questionnaire (PHQ-9) | Depression symptom score (PHQ-9) | 0–27 |
+| Generalized Anxiety Disorder scale (GAD-7) | Anxiety symptom score (GAD-7) | 0–21 |
+| Epworth Sleepiness Scale (Epworth) | Daytime sleepiness score (Epworth) | 0–24 |
+
+Named score groups use **None (0)**, **Minimal (1–4)**, **Mild (5–9)**, **Moderate (10–14)**, and **Severe (15+)**. For PHQ-9, the project combines scores of 15–19 and 20–27 into the top group. For GAD-7, the top group covers scores of 15–21. Figure 7 in the presentation reference notebook shows score ranges alone.
 
 ## Run locally
 
@@ -27,7 +35,7 @@ For the standalone browser view, create the project environment once with `pytho
 
 Using the project interpreter keeps Voilà and its Python kernel in the same environment. If port 8866 is already in use, stop the earlier server with **Ctrl+C** or launch with `--port=8867`.
 
-The dashboard opens on **Overview**, with the study context and static charts. Select **Explore data** or **Explore** in the navigation to use one interactive chart at a time. In **Student groups**, use **Compare by** to switch between university years and gender. In **Anxiety**, choose a density heatmap, individual points, or PHQ-9 by GAD-7 score band. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
+The dashboard opens on **Overview**, with the study context and static charts. Select **Explore data** or **Explore** in the navigation to use one interactive chart at a time. In **Student groups**, use **Compare by** to switch between university years and gender. In **Anxiety**, choose a density heatmap, individual points, or PHQ-9 by GAD-7 group. To regenerate the PDFs from the cleaned data, run `python Infographic.py` and `python Presentation.py`.
 
 ## Binder deployment
 
@@ -35,4 +43,4 @@ Binder requires a publicly readable GitHub repository. Publish the dashboard not
 
 ## Source
 
-The notebook uses the supplied cleaned version of [Depression and Anxiety Data](https://www.kaggle.com/datasets/shahzadahmad0402/depression-and-anxiety-data). One row represents one student. Results are descriptive and apply to the sample.
+The notebook uses the supplied cleaned version of [Depression and Anxiety Data](https://www.kaggle.com/datasets/shahzadahmad0402/depression-and-anxiety-data). One row represents one student. The CSV preserves its supplied column names and severity values. The analysis derives the display groups from questionnaire totals.

@@ -4,10 +4,10 @@ Run: python Infographic.py
 
 Presenter notes
 ---------------
-Read the PHQ-9 bands from top to bottom in order of depression symptom scores.
-Within each band, the dot is the median reported Epworth daytime sleepiness
-score, and the line spans the first and third quartiles. The column on the
-right counts students with a valid score for both questionnaires in that band.
+Read the PHQ-9 score groups from top to bottom in order of depression symptom scores.
+For each group, the dot marks the median daytime sleepiness score (Epworth)
+and the line spans the first and third quartiles. The column on the right
+counts students with a valid score for both questionnaires in that group.
 Use the dots to compare typical sleepiness and the lines to show overlap.
 The result is a descriptive comparison within the supplied student sample.
 """
@@ -69,7 +69,7 @@ def build_infographic(dataset):
         )
         figure.text(
             left, 0.878,
-            "Daytime sleepiness was higher\nin higher PHQ-9 bands",
+            "Daytime sleepiness was higher\nin higher PHQ-9 score groups",
             fontsize=29, fontweight="bold", linespacing=1.10, va="top",
         )
         low_median = summary.iloc[0]["median"]
@@ -77,8 +77,8 @@ def build_infographic(dataset):
         valid = int(summary["valid_scores"].sum())
         figure.text(
             left, 0.745,
-            f"Median Epworth scores were {low_median:g} in the lowest PHQ-9 band\n"
-            f"and {high_median:g} in {SEVERE_BAND}. The chart uses {valid:,} of {total_records:,}\n"
+            f"The median daytime sleepiness score (Epworth) was {low_median:g} in\n"
+            f"{BAND_LABELS[0]} and {high_median:g} in {SEVERE_BAND}. The chart uses {valid:,} of {total_records:,}\n"
             "student records with both scores.",
             fontsize=13, color=MUTED, linespacing=1.50, va="top",
         )
@@ -94,9 +94,9 @@ def build_infographic(dataset):
         for spine in ("top", "right", "left"):
             chart.spines[spine].set_visible(False)
         chart.spines["bottom"].set_color(RULE)
-        chart.set_xlabel("Epworth daytime sleepiness score", fontsize=12, labelpad=10)
+        chart.set_xlabel("Daytime sleepiness score (Epworth)", fontsize=12, labelpad=10)
 
-        figure.text(left, 0.623, "PHQ-9 band", fontsize=10.5, fontweight="bold")
+        figure.text(left, 0.623, "Depression score group (PHQ-9)", fontsize=10.5, fontweight="bold")
         figure.text(0.912, 0.623, "Valid n", fontsize=10.5, fontweight="bold", ha="right")
         for position, (band, stats) in enumerate(summary.iterrows()):
             color = AMBER if band == BAND_LABELS[-1] else TEAL
@@ -127,15 +127,15 @@ def build_infographic(dataset):
         )
         figure.text(
             left, 0.174,
-            "The ranges overlap across bands. The pattern describes an association\n"
+            "The ranges overlap across groups. The pattern describes an association\n"
             "in a single sample of University of Lahore undergraduates.",
             fontsize=11.5, color=MUTED, linespacing=1.45, va="top",
         )
         figure.text(
-            left, 0.125,
+            left, 0.122,
             f"{SEVERE_BAND_NOTE}\n"
-            "PHQ-9 bands summarize reported depression symptom scores. Epworth scores\n"
-            "summarize daytime sleepiness, with higher values indicating greater sleepiness.",
+            "Patient Health Questionnaire (PHQ-9) scores reflect reported depression symptoms.\n"
+            "Higher Epworth Sleepiness Scale (Epworth) scores indicate greater daytime sleepiness.",
             fontsize=9.5, color=MUTED, linespacing=1.45, va="top",
         )
         figure.text(

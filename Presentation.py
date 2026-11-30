@@ -113,7 +113,7 @@ def context(data):
     ax.axvline(9.5, color=AMBER, linestyle=(0, (4, 3)), linewidth=1.8)
     ax.set_xticks([0, 5, 10, 15, 20, 25])
     ax.set_xlim(-.65, 27.65)
-    ax.set_xlabel("PHQ-9 score", fontsize=14)
+    ax.set_xlabel("Depression symptom score (PHQ-9)", fontsize=14)
     ax.set_ylabel("Student records", fontsize=14)
     ax.grid(axis="y")
     slide_text(fig, .47, .115, SOURCE, 10, MUTED, url=SOURCE_URL)
@@ -123,17 +123,20 @@ def context(data):
 def purpose():
     fig = page(3, "Four questions guide the exploration")
     rows = [
-        ("A   Student groups", "How do PHQ-9 distributions vary by university year?"),
+        ("A   Student groups", "How do PHQ-9 scores vary by university year?"),
         ("B   Anxiety", "How closely do anxiety and depression scores move together?"),
-        ("C   Daytime sleepiness", "How do Epworth scores vary across PHQ-9 bands?"),
-        ("D   Reported care", "What share of each band reported a diagnosis or treatment?"),
+        ("C   Daytime sleepiness", "How do Epworth scores vary across PHQ-9 score groups?"),
+        ("D   Reported care", "What share of each group reported a diagnosis or treatment?"),
     ]
     for index, (label, question) in enumerate(rows):
-        y = .721 - .118 * index
+        y = .721 - .108 * index
         slide_text(fig, .07, y, label, 16, TEAL, "bold")
         slide_text(fig, .335, y, question, 17)
-    slide_text(fig, .07, .199, "Use About for sample-wide findings and Explore for subgroup comparisons.",
+    slide_text(fig, .07, .293, "Use About for sample-wide findings and Explore for subgroup comparisons.",
                16, MUTED)
+    slide_text(fig, .07, .208, "Patient Health Questionnaire (PHQ-9)\n"
+               "Generalized Anxiety Disorder scale (GAD-7)\n"
+               "Epworth Sleepiness Scale (Epworth)", 13, MUTED)
     return fig
 
 
@@ -151,7 +154,7 @@ def student_groups(data):
         flierprops={"marker": "o", "markersize": 3, "markerfacecolor": TEAL, "markeredgecolor": TEAL})
     ax.set_ylim(-.75, 27.5)
     ax.set_yticks([0, 5, 10, 15, 20, 25])
-    ax.set_ylabel("PHQ-9 score", fontsize=14)
+    ax.set_ylabel("Depression symptom score (PHQ-9)", fontsize=14)
     ax.grid(axis="y")
     slide_text(fig, .667, .688, "Panel A  /  Spread", 15, TEAL, "bold")
     slide_text(fig, .667, .626, "Read the middle line for\nthe median and the box\nfor the middle half.", 16)
@@ -182,9 +185,9 @@ def association(data):
         im = ax.pcolormesh(xedges, yedges, counts.T, cmap=palette, vmin=1, vmax=max_count)
         ax.set_xticks([0, 5, 10, 15, 20])
         ax.set_yticks([0, 5, 10, 15, 20, 25])
-        ax.set_xlabel("GAD-7 score", fontsize=14)
+        ax.set_xlabel("Anxiety symptom score (GAD-7)", fontsize=14)
         if index == 0:
-            ax.set_ylabel("PHQ-9 score", fontsize=14)
+            ax.set_ylabel("Depression symptom score (PHQ-9)", fontsize=14)
         else:
             ax.tick_params(labelleft=False)
     cax = fig.add_axes([.896, .26, .012, .38])
@@ -197,10 +200,11 @@ def association(data):
 
 
 def sleep_and_care(data):
-    fig = page(6, "Sleepiness and care by PHQ-9 band")
+    fig = page(6, "Sleepiness and care by PHQ-9 score group")
     sleep = data.groupby("band", observed=False).epworth_score.agg(["median", "count"])
     ax = chart_axes(fig, [.19, .258, .27, .363])
     slide_text(fig, .085, .709, "Panel C  /  Daytime sleepiness", 16, TEAL, "bold")
+    slide_text(fig, .085, .646, "Depression score group (PHQ-9)", 12, MUTED)
     for y, (band, row) in enumerate(sleep.iterrows()):
         point_color = AMBER if band == SEVERE_BAND else TEAL
         ax.scatter(row["median"], y, color=point_color, s=95, zorder=3)
@@ -209,11 +213,12 @@ def sleep_and_care(data):
     ax.set_yticks(range(len(BAND_LABELS)), BAND_LABELS)
     ax.invert_yaxis()
     ax.set_xlim(0, 14)
-    ax.set_xlabel("Median Epworth score", fontsize=13)
+    ax.set_xlabel("Median daytime sleepiness score (Epworth)", fontsize=12)
     ax.grid(axis="x")
 
     ax = chart_axes(fig, [.668, .258, .245, .363])
     slide_text(fig, .552, .709, "Panel D  /  Reported care", 16, TEAL, "bold")
+    slide_text(fig, .552, .646, "Depression score group (PHQ-9)", 12, MUTED)
     outcomes = [("depression_diagnosis", "Diagnosis", TEAL, "o", -.13),
                 ("depression_treatment", "Treatment", AMBER, "s", .13)]
     for column, label, color, marker, offset in outcomes:
@@ -237,12 +242,12 @@ def sleep_and_care(data):
 
 
 def infographic(data, data_path):
-    fig = page(7, "Typical sleepiness rose across PHQ-9 bands")
+    fig = page(7, "Sleepiness rose across PHQ-9 score groups")
     stats = data.groupby("band", observed=False).epworth_score.agg(["median", "count"])
     low, high = stats.loc[BAND_LABELS[0]], stats.loc[SEVERE_BAND]
     slide_text(fig, .065, .713, "The draft infographic follows one pattern\nacross the full sample.", 20)
     slide_text(fig, .065, .55, f"{low['median']:.0f}  →  {high['median']:.0f}", 48, TEAL, "bold")
-    slide_text(fig, .07, .424, f"Median Epworth points from\n{BAND_LABELS[0]} to {SEVERE_BAND}", 19)
+    slide_text(fig, .07, .424, f"Median daytime sleepiness score\n(Epworth), from {BAND_LABELS[0]} to {SEVERE_BAND}", 18)
     slide_text(fig, .07, .281, f"Valid sleepiness scores\nn = {int(low['count'])} in {BAND_LABELS[0]}  ·  n = {int(high['count'])} in {SEVERE_BAND}",
                14, MUTED)
     slide_text(fig, .07, .163, f"{SEVERE_BAND} combines PHQ-9 scores\n15–19 and 20–27 for this project.", 13, MUTED)
@@ -261,9 +266,9 @@ def infographic(data, data_path):
 
 def close():
     fig = page(8, "The range of experiences still matters")
-    slide_text(fig, .068, .681, "Higher PHQ-9 bands had higher typical daytime\nsleepiness in this sample.",
+    slide_text(fig, .068, .681, "Students in higher PHQ-9 score groups typically\nreported greater daytime sleepiness.",
                25, TEAL, "bold")
-    slide_text(fig, .068, .452, "The score ranges overlap across bands.\nThe pattern describes one undergraduate sample\nand cannot establish cause.",
+    slide_text(fig, .068, .452, "The sleepiness scores overlap across groups.\nThe pattern describes one undergraduate sample\nand cannot establish cause.",
                22)
     slide_text(fig, .068, .211, "Which view communicates that overlap most clearly?", 17, MUTED)
     return fig
