@@ -27,7 +27,9 @@ PROJECT_DIR = Path(__file__).resolve().parent
 SOURCE_URL = "https://www.kaggle.com/datasets/shahzadahmad0402/depression-and-anxiety-data"
 BAND_EDGES = [-1, 0, 4, 9, 14, 27]
 SEVERE_BAND = "Severe (15+)"
-BAND_LABELS = ["0", "1–4", "5–9", "10–14", SEVERE_BAND]
+BAND_LABELS = [
+    "None (0)", "Minimal (1–4)", "Mild (5–9)", "Moderate (10–14)", SEVERE_BAND,
+]
 SEVERE_BAND_NOTE = f"For this project, {SEVERE_BAND} combines PHQ-9 scores 15–19 and 20–27."
 PAPER = "#F5F4EF"
 INK = "#142836"
@@ -81,7 +83,7 @@ def build_infographic(dataset):
             fontsize=13, color=MUTED, linespacing=1.50, va="top",
         )
 
-        chart = figure.add_axes([0.28, 0.305, 0.55, 0.30], facecolor=PAPER)
+        chart = figure.add_axes([0.315, 0.305, 0.515, 0.30], facecolor=PAPER)
         chart.set_xlim(0, 16)
         chart.set_ylim(len(summary) - 0.5, -0.5)
         chart.set_yticks([])

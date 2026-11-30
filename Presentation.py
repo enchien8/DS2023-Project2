@@ -199,7 +199,7 @@ def association(data):
 def sleep_and_care(data):
     fig = page(6, "Sleepiness and care by PHQ-9 band")
     sleep = data.groupby("band", observed=False).epworth_score.agg(["median", "count"])
-    ax = chart_axes(fig, [.14, .258, .32, .363])
+    ax = chart_axes(fig, [.19, .258, .27, .363])
     slide_text(fig, .085, .709, "Panel C  /  Daytime sleepiness", 16, TEAL, "bold")
     for y, (band, row) in enumerate(sleep.iterrows()):
         point_color = AMBER if band == SEVERE_BAND else TEAL
@@ -212,7 +212,7 @@ def sleep_and_care(data):
     ax.set_xlabel("Median Epworth score", fontsize=13)
     ax.grid(axis="x")
 
-    ax = chart_axes(fig, [.576, .258, .337, .363])
+    ax = chart_axes(fig, [.668, .258, .245, .363])
     slide_text(fig, .552, .709, "Panel D  /  Reported care", 16, TEAL, "bold")
     outcomes = [("depression_diagnosis", "Diagnosis", TEAL, "o", -.13),
                 ("depression_treatment", "Treatment", AMBER, "s", .13)]
@@ -239,11 +239,11 @@ def sleep_and_care(data):
 def infographic(data, data_path):
     fig = page(7, "Typical sleepiness rose across PHQ-9 bands")
     stats = data.groupby("band", observed=False).epworth_score.agg(["median", "count"])
-    low, high = stats.loc["0"], stats.loc[SEVERE_BAND]
+    low, high = stats.loc[BAND_LABELS[0]], stats.loc[SEVERE_BAND]
     slide_text(fig, .065, .713, "The draft infographic follows one pattern\nacross the full sample.", 20)
     slide_text(fig, .065, .55, f"{low['median']:.0f}  →  {high['median']:.0f}", 48, TEAL, "bold")
-    slide_text(fig, .07, .424, f"Median Epworth points from\nPHQ-9 band 0 to {SEVERE_BAND}", 19)
-    slide_text(fig, .07, .281, f"Valid sleepiness scores\nn = {int(low['count'])} in band 0  ·  n = {int(high['count'])} in {SEVERE_BAND}",
+    slide_text(fig, .07, .424, f"Median Epworth points from\n{BAND_LABELS[0]} to {SEVERE_BAND}", 19)
+    slide_text(fig, .07, .281, f"Valid sleepiness scores\nn = {int(low['count'])} in {BAND_LABELS[0]}  ·  n = {int(high['count'])} in {SEVERE_BAND}",
                14, MUTED)
     slide_text(fig, .07, .163, f"{SEVERE_BAND} combines PHQ-9 scores\n15–19 and 20–27 for this project.", 13, MUTED)
 
