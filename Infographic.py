@@ -54,7 +54,7 @@ def summarize_sleepiness(records):
 
 
 def draw_phq_histogram(figure, counts):
-    histogram = figure.add_axes([0.485, 0.190, 0.433, 0.137], facecolor=PAPER)
+    histogram = figure.add_axes([0.145, 0.218, 0.773, 0.107], facecolor=PAPER)
     histogram.bar(
         counts.index, counts, width=0.86,
         color=[AMBER if score >= PHQ_SCREENING_THRESHOLD else TEAL for score in counts.index],
@@ -165,23 +165,20 @@ def build_infographic(dataset):
         figure.add_artist(Line2D([left, 0.918], [0.378, 0.378], color=RULE, linewidth=1))
         figure.text(left, 0.359, "PHQ-9 screening context", fontsize=16, fontweight="bold", va="top")
         figure.text(
-            left, 0.321, f"{screened / phq_total:.1%}",
-            fontsize=34, fontweight="bold", color=AMBER, va="top",
+            0.918, 0.355,
+            f"{screened / phq_total:.1%}  ·  {screened:,} of {phq_total:,} students scored {PHQ_SCREENING_THRESHOLD}+",
+            fontsize=11, fontweight="bold", color=AMBER, ha="right", va="top",
         )
-        figure.text(
-            left, 0.264, f"{screened:,} of {phq_total:,} students scored {PHQ_SCREENING_THRESHOLD}+",
-            fontsize=11, fontweight="bold", va="top",
-        )
-        figure.text(
-            left, 0.234, f"A score of {PHQ_SCREENING_THRESHOLD} or higher commonly\n"
-            "flags symptoms for follow-up.\n"
-            "Diagnosis requires a separate assessment.",
-            fontsize=10, color=MUTED, linespacing=1.40, va="top",
-        )
-        figure.text(left, 0.160, "Each bar counts students with that score.", fontsize=9.5, color=MUTED)
         draw_phq_histogram(figure, phq_counts)
+        figure.text(
+            left, 0.173,
+            "Each bar counts students with that score. "
+            f"A score of {PHQ_SCREENING_THRESHOLD} or higher commonly flags symptoms for follow-up.\n"
+            "Diagnosis requires a separate assessment.",
+            fontsize=9.5, color=MUTED, linespacing=1.35, va="top",
+        )
 
-        figure.add_artist(Line2D([left, 0.918], [0.140, 0.140], color=RULE, linewidth=1))
+        figure.add_artist(Line2D([left, 0.918], [0.133, 0.133], color=RULE, linewidth=1))
         figure.text(
             left, 0.127,
             "Patient Health Questionnaire (PHQ-9) asks how often nine depression symptoms occurred\n"
