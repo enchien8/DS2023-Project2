@@ -2,7 +2,7 @@
 
 **Opening question:** How do depression symptom scores vary across students, and what patterns do they show with anxiety, daytime sleepiness, and reported care?
 
-**One sentence to remember:** In this sample, the median daytime sleepiness score was 4 points in the two lowest PHQ-9 bands and reached 10 points in the highest band. Individual scores overlapped across groups.
+**One sentence to remember:** In this sample, the median daytime sleepiness score was 4 points in the two lowest PHQ-9 bands and reached 10 points in the **Severe (15+)** band. Individual scores overlapped across groups.
 
 Use the talk track for rehearsal and the reference tables for questions. The [eight slides](Presentation.pdf), [dashboard](Dashboard.ipynb), and [infographic draft](Infographic-draft.pdf) follow the same story.
 
@@ -25,7 +25,7 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 
 ### 1 · Student Depression Analytics
 
-> We wanted to understand what tends to accompany higher depression symptom scores in a university sample. When we compared students across depression score bands, daytime sleepiness stood out. The median sleepiness score was 4 in the two lowest bands and 10 in the highest band, though students within each band had a range of experiences. We’ll use the dashboard to show how we reach that comparison and how the picture changes when we focus on a subgroup.
+> We wanted to understand what tends to accompany higher depression symptom scores in a university sample. When we compared students across depression score bands, daytime sleepiness stood out. The median sleepiness score was 4 in the two lowest bands and 10 in the **Severe (15+)** band, though students within each band had a range of experiences. We’ll use the dashboard to show how we reach that comparison and how the picture changes when we focus on a subgroup.
 
 **Context if asked.** The project describes 783 undergraduate student records from a University of Lahore sample. Each row represents a student. Say this once to set the scope. The presentation can then focus on the findings.
 
@@ -72,17 +72,17 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 
 > The left side summarizes sleepiness by PHQ-9 band. Epworth points measure reported daytime sleepiness, and higher points indicate more sleepiness. The median is 4 in both low score bands, then 6, 8, and 10 in ascending bands. The sleepiness tab lets us go from that summary to a boxplot. That matters because the boxes show variation within each group. Even when one group has a higher center, many students can have similar scores across bands.
 >
-> The right side answers a different question. Read each row as a PHQ-9 band and each point as the percentage who answered yes to one outcome. In the 15+ group, 14 out of 54 reported a depression diagnosis, about 26%. Twelve out of 54 reported treatment, about 22%. The labels give the count and denominator for each response. Some students may appear in both measures, and the survey gives us limited information about how the two responses relate.
+> The right side answers a different question. Read each row as a PHQ-9 band and each point as the percentage who answered yes to one outcome. In the Severe (15+) group, 14 out of 54 reported a depression diagnosis, about 26%. Twelve out of 54 reported treatment, about 22%. The labels give the count and denominator for each response. Some students may appear in both measures, and the survey gives us limited information about how the two responses relate.
 
-**Live move:** Open **Sleepiness** with the filters reset, then switch between **Boxplot** and **Median and middle half**. Open **Reported care**, select **Treatment**, and read the 15+ point. Return to **Both** if asked to compare within a band.
+**Live move:** Open **Sleepiness** with the filters reset, then switch between **Boxplot** and **Median and middle half**. Open **Reported care**, select **Treatment**, and read the Severe (15+) point. Return to **Both** if asked to compare within a band.
 
-**Why reset between tabs?** The filters persist. The Year 2 male selection has 2 valid Epworth scores in the zero band and 5 in the 15+ band. The headline values describe the full sample.
+**Why reset between tabs?** The filters persist. The Year 2 male selection has 2 valid Epworth scores in the zero band and 5 in the Severe (15+) band. The headline values describe the full sample.
 
-**Keep denominators straight.** The 15+ band contains 54 students. It has 53 valid Epworth scores and 54 valid responses for each care question. Use the denominator printed next to the statistic you are describing.
+**Keep denominators straight.** The Severe (15+) band contains 54 students. It has 53 valid Epworth scores and 54 valid responses for each care question. Use the denominator printed next to the statistic you are describing.
 
 ### 7 · Typical sleepiness rose across PHQ-9 bands
 
-> The infographic is built around one question: how does typical daytime sleepiness differ across depression symptom bands? Start with the first row. The dot is the median of 4, the line spans the middle half from 1 to 6.5, and 19 students contributed valid scores. In the 15+ row, the median is 10, the middle half spans 7 to 13, and 53 students contributed. The common horizontal scale lets a reader compare the centers and intervals across all five rows. The middle bands make the pattern visible, and their intervals show how scores can overlap even as the medians move higher.
+> The infographic is built around one question: how does typical daytime sleepiness differ across depression symptom bands? Start with the first row. The dot is the median of 4, the line spans the middle half from 1 to 6.5, and 19 students contributed valid scores. In the Severe (15+) row, the median is 10, the middle half spans 7 to 13, and 53 students contributed. The common horizontal scale lets a reader compare the centers and intervals across all five rows. The middle bands make the pattern visible, and their intervals show how scores can overlap even as the medians move higher.
 
 **If showing the standalone PDF:** Point to the legend, the source, and the valid sample counts. The chart uses 773 records with both PHQ-9 and Epworth scores. The full dashboard sample contains 783 records.
 
@@ -100,7 +100,7 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 |---|---|---|---|
 | About · PHQ-9 histogram | Bars at integer scores, with height giving student counts. Color highlights the 10+ range. | The most common score was 4. The threshold splits the distribution at 10. | Read counts from the vertical axis and the 24.8% from its printed summary. |
 | About · PHQ-9 and GAD-7 | A grid of score pairs, with color intensity showing count. | The higher PHQ-9 scores tend to occur at higher GAD-7 scores, with dispersion. | This view describes all 783 pairs. Read rho alongside the pattern. |
-| About · Epworth medians | One dot per band, with vertical position giving the median and a label giving valid n. | The first two bands tie at 4 and the last band reaches 10. | Open Sleepiness to see the spread that the median summary leaves out. |
+| About · Epworth medians | One dot per band, with horizontal position giving the median and a label giving valid n. | The first two bands tie at 4 and the Severe (15+) band reaches 10. | Open Sleepiness to see the spread that the median summary leaves out. |
 | Explore A · PHQ-9 by university year | Four distributions share one score scale. Boxes compare the center and middle half. | Years 1 and 2 both have median 7. Year 3 has median 5, with substantial overlap. | **Gender** changes the records. **Median and middle half** emphasizes the summary. The year filter pauses here. |
 | Explore B · Anxiety | Heatmap cells count repeated pairs. The alternate point view shows locations of individual score pairs. | Full sample ρ = 0.65. The demo selection gives ρ = 0.47. | **University year** and **Gender** change the records. Compare count legends when the scale changes. |
 | Explore C · Sleepiness | The bands are ordered by PHQ-9. Vertical position shows Epworth points. | Compare the location and overlap of the boxes and note the smaller extreme groups. | Both filters apply. Swap between the boxplot and **Median and middle half** depending on the comparison. |
@@ -129,7 +129,7 @@ Rates below are calculated from the cleaned CSV. The dashboard rounds its care p
 | 1–4 | 226 | 222 | 4 | 3–6 | 12/226 (5.3%) | 10/225 (4.4%) |
 | 5–9 | 344 | 341 | 6 | 4–9 | 17/343 (5.0%) | 17/341 (5.0%) |
 | 10–14 | 140 | 138 | 8 | 5–10 | 22/140 (15.7%) | 17/140 (12.1%) |
-| 15+ | 54 | 53 | 10 | 7–13 | 14/54 (25.9%) | 12/54 (22.2%) |
+| Severe (15+) | 54 | 53 | 10 | 7–13 | 14/54 (25.9%) | 12/54 (22.2%) |
 
 | Anxiety and depression score pairs | Female ρ (n) | Male ρ (n) |
 |---|---:|---:|
@@ -143,7 +143,7 @@ Use the subgroup table to answer audience questions. The presentation focuses on
 
 ## Questions you may get
 
-**Why normalize care responses by group size?** A raw count answers how many respondents reported a diagnosis or treatment. A percentage answers what share reported it among people with a valid response in the relevant group. For example, 22 reports in the 10–14 band is more than 14 reports in the 15+ band, while the rates are about 16% and 26% because the first group is larger.
+**Why normalize care responses by group size?** A raw count answers how many respondents reported a diagnosis or treatment. A percentage answers what share reported it among people with a valid response in the relevant group. For example, 22 reports in the 10–14 band is more than 14 reports in the Severe (15+) band, while the rates are about 16% and 26% because the first group is larger.
 
 **Did about one quarter of the students have depression?** State the measurement precisely. About one quarter scored 10 or higher on a depression symptom questionnaire. In the separate diagnosis field, 66 of 782 valid responses reported a diagnosis. These numbers measure different things and cannot be used on their own to estimate how many students needed care.
 
@@ -151,9 +151,9 @@ Use the subgroup table to answer audience questions. The presentation focuses on
 
 **Why Spearman for this comparison?** The scores are bounded, discrete totals with many ties. Spearman measures rank association, which answers whether students with higher scores on one measure tend to have higher scores on the other, without requiring a straight-line relationship between the totals. The heatmap shows where the pairs actually fall.
 
-**Why split 0 from 1–4 and combine 15+?** Separating zero brings out a group with no symptom points on that scale. Combining the two highest PHQ-9 severity bands gives a clearer overview and a larger group than either of the two bands on its own. The bands are a dashboard choice. Standard PHQ-9 scoring groups 0–4 together and distinguishes 15–19 from 20–27. Numerically similar bands on PHQ-9 and GAD-7 refer to different symptom measures. [PHQ-9 validation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/) · [GAD-7 validation study](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/410326)
+**Why split 0 from 1–4 and use Severe (15+)?** Separating zero brings out a group with no symptom points on that scale. The project label Severe (15+) combines PHQ-9 scores of 15–19 (moderately severe) and 20–27 (severe) into one group. This makes the group larger than either standard band on its own. Standard PHQ-9 scoring groups 0–4 together. Numerically similar bands on PHQ-9 and GAD-7 refer to different symptom measures. [PHQ-9 validation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/) · [GAD-7 validation study](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/410326)
 
-**What happens if we separate the top two bands?** In this cleaned sample, the median Epworth score is 9 for PHQ-9 scores 15–19 (42 valid scores) and 11 for scores 20–27 (11 valid scores). That smaller group offers less information, so use the displayed 15+ summary for the main takeaway. Keep this split in reserve for Q&A.
+**What happens if we separate the top two bands?** In this cleaned sample, the median Epworth score is 9 for PHQ-9 scores 15–19 (42 valid scores) and 11 for scores 20–27 (11 valid scores). That smaller group offers less information, so use the displayed Severe (15+) summary for the main takeaway. Keep this split in reserve for Q&A.
 
 **Do these results show that depression causes sleepiness?** The study compares recorded scores from one sample. The records do not establish whether sleepiness or depression symptoms came first, or account for other factors that could affect both. Describe a relationship in the observed responses.
 

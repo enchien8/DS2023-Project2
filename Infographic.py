@@ -26,7 +26,9 @@ from matplotlib.ticker import MultipleLocator
 PROJECT_DIR = Path(__file__).resolve().parent
 SOURCE_URL = "https://www.kaggle.com/datasets/shahzadahmad0402/depression-and-anxiety-data"
 BAND_EDGES = [-1, 0, 4, 9, 14, 27]
-BAND_LABELS = ["0", "1–4", "5–9", "10–14", "15+"]
+SEVERE_BAND = "Severe (15+)"
+BAND_LABELS = ["0", "1–4", "5–9", "10–14", SEVERE_BAND]
+SEVERE_BAND_NOTE = f"For this project, {SEVERE_BAND} combines PHQ-9 scores 15–19 and 20–27."
 PAPER = "#F5F4EF"
 INK = "#142836"
 MUTED = "#4A6068"
@@ -73,13 +75,13 @@ def build_infographic(dataset):
         valid = int(summary["valid_scores"].sum())
         figure.text(
             left, 0.745,
-            f"Median Epworth score rose from {low_median:g} points in the lowest band\n"
-            f"to {high_median:g} points in the 15+ band. The chart compares {valid:,} of "
-            f"{total_records:,} student\nrecords with valid scores on both measures.",
+            f"Median Epworth scores were {low_median:g} in the lowest PHQ-9 band\n"
+            f"and {high_median:g} in {SEVERE_BAND}. The chart uses {valid:,} of {total_records:,}\n"
+            "student records with both scores.",
             fontsize=13, color=MUTED, linespacing=1.50, va="top",
         )
 
-        chart = figure.add_axes([0.25, 0.305, 0.58, 0.30], facecolor=PAPER)
+        chart = figure.add_axes([0.28, 0.305, 0.55, 0.30], facecolor=PAPER)
         chart.set_xlim(0, 16)
         chart.set_ylim(len(summary) - 0.5, -0.5)
         chart.set_yticks([])
@@ -128,7 +130,8 @@ def build_infographic(dataset):
             fontsize=11.5, color=MUTED, linespacing=1.45, va="top",
         )
         figure.text(
-            left, 0.106,
+            left, 0.125,
+            f"{SEVERE_BAND_NOTE}\n"
             "PHQ-9 bands summarize reported depression symptom scores. Epworth scores\n"
             "summarize daytime sleepiness, with higher values indicating greater sleepiness.",
             fontsize=9.5, color=MUTED, linespacing=1.45, va="top",

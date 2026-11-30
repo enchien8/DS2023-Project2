@@ -18,6 +18,8 @@ from matplotlib.backends.backend_pdf import PdfPages
 import numpy as np
 import pandas as pd
 
+from Infographic import BAND_EDGES, BAND_LABELS, SEVERE_BAND, SEVERE_BAND_NOTE, build_infographic
+
 
 PAPER = "#F5F4EF"
 INK = "#142836"
@@ -26,7 +28,6 @@ AMBER = "#B45238"
 MUTED = "#465E68"
 RULE = "#D0D8D7"
 WHITE = "#FFFFFF"
-BANDS = ["0", "1–4", "5–9", "10–14", "15+"]
 TEAM = "Ethan Chien  ·  Will Choi  ·  Rachel Yi  ·  Diana Wang  ·  Maggie Lin"
 SOURCE = "Depression and Anxiety Data · Kaggle"
 SOURCE_URL = "https://www.kaggle.com/datasets/shahzadahmad0402/depression-and-anxiety-data"
@@ -81,7 +82,7 @@ def load_data(path):
     data = pd.read_csv(path, keep_default_na=False, na_values=[""])
     for name in ["phq_score", "gad_score", "epworth_score"]:
         data[name] = pd.to_numeric(data[name], errors="coerce")
-    data["band"] = pd.cut(data.phq_score, [-1, 0, 4, 9, 14, 27], labels=BANDS)
+    data["band"] = pd.cut(data.phq_score, BAND_EDGES, labels=BAND_LABELS)
     return data
 
 
@@ -198,19 +199,18 @@ def association(data):
 def sleep_and_care(data):
     fig = page(6, "Sleepiness and care by PHQ-9 band")
     sleep = data.groupby("band", observed=False).epworth_score.agg(["median", "count"])
-    ax = chart_axes(fig, [.11, .258, .35, .363])
+    ax = chart_axes(fig, [.14, .258, .32, .363])
     slide_text(fig, .085, .709, "Panel C  /  Daytime sleepiness", 16, TEAL, "bold")
     for y, (band, row) in enumerate(sleep.iterrows()):
-        point_color = AMBER if band == "15+" else TEAL
+        point_color = AMBER if band == SEVERE_BAND else TEAL
         ax.scatter(row["median"], y, color=point_color, s=95, zorder=3)
         ax.annotate(f'{row["median"]:.0f}', (row["median"], y),
                     xytext=(8, 0), textcoords="offset points", va="center", color=point_color, fontsize=13)
-    ax.set_yticks(range(len(BANDS)), BANDS)
+    ax.set_yticks(range(len(BAND_LABELS)), BAND_LABELS)
     ax.invert_yaxis()
     ax.set_xlim(0, 14)
     ax.set_xlabel("Median Epworth score", fontsize=13)
     ax.grid(axis="x")
-    slide_text(fig, .085, .145, "Switch views to see medians and spread.", 13, MUTED)
 
     ax = chart_axes(fig, [.576, .258, .337, .363])
     slide_text(fig, .552, .709, "Panel D  /  Reported care", 16, TEAL, "bold")
@@ -221,29 +221,31 @@ def sleep_and_care(data):
         yes = answers.isin(["true", "yes", "1", "1.0"])
         valid = yes | answers.isin(["false", "no", "0", "0.0"])
         rates = yes.groupby(data.band, observed=False).sum() / valid.groupby(data.band, observed=False).sum()
-        ax.scatter(rates * 100, np.arange(len(BANDS)) + offset, s=75, marker=marker,
+        ax.scatter(rates * 100, np.arange(len(BAND_LABELS)) + offset, s=75, marker=marker,
                    color=color, label=label, zorder=3)
-    ax.set_yticks(range(len(BANDS)), BANDS)
+    ax.set_yticks(range(len(BAND_LABELS)), BAND_LABELS)
     ax.invert_yaxis()
     ax.set_xlim(-1, 100)
     ax.set_xticks([0, 25, 50, 75, 100])
     ax.set_xlabel("Share reporting yes (%)", fontsize=13)
     ax.legend(frameon=False, fontsize=12, loc="upper right")
     ax.grid(axis="x")
-    slide_text(fig, .552, .145, "Choose diagnosis, treatment, or both.", 13, MUTED)
+    slide_text(fig, .085, .160, "Switch views to see medians and spread.", 13, MUTED)
+    slide_text(fig, .552, .160, "Choose diagnosis, treatment, or both.", 13, MUTED)
+    slide_text(fig, .085, .108, SEVERE_BAND_NOTE, 12, MUTED)
     return fig
 
 
 def infographic(data, data_path):
     fig = page(7, "Typical sleepiness rose across PHQ-9 bands")
     stats = data.groupby("band", observed=False).epworth_score.agg(["median", "count"])
-    low, high = stats.loc["0"], stats.loc["15+"]
+    low, high = stats.loc["0"], stats.loc[SEVERE_BAND]
     slide_text(fig, .065, .713, "The draft infographic follows one pattern\nacross the full sample.", 20)
     slide_text(fig, .065, .55, f"{low['median']:.0f}  →  {high['median']:.0f}", 48, TEAL, "bold")
-    slide_text(fig, .07, .424, "Median Epworth points from\nPHQ-9 band 0 to band 15+", 19)
-    slide_text(fig, .07, .281, f"Valid sleepiness scores\nn = {int(low['count'])} in band 0     ·     n = {int(high['count'])} in band 15+",
+    slide_text(fig, .07, .424, f"Median Epworth points from\nPHQ-9 band 0 to {SEVERE_BAND}", 19)
+    slide_text(fig, .07, .281, f"Valid sleepiness scores\nn = {int(low['count'])} in band 0  ·  n = {int(high['count'])} in {SEVERE_BAND}",
                14, MUTED)
-    from Infographic import build_infographic
+    slide_text(fig, .07, .163, f"{SEVERE_BAND} combines PHQ-9 scores\n15–19 and 20–27 for this project.", 13, MUTED)
 
     figure = build_infographic(data_path)
     with BytesIO() as preview:

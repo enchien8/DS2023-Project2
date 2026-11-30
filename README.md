@@ -4,6 +4,8 @@ Ethan Chien, Will Choi, Rachel Yi, Diana Wang, and Maggie Lin
 
 Higher PHQ-9 symptom score bands went with higher median daytime sleepiness in this sample of University of Lahore undergraduates. The dashboard lets viewers compare the underlying distributions, explore whether patterns persist within selected groups, and compare reported diagnosis and treatment.
 
+**PHQ-9 grouping:** The project label **Severe (15+)** combines scores of 15–19 and 20–27 for comparison.
+
 | Submission item | File |
 |---|---|
 | Voilà dashboard | [Dashboard.ipynb](Dashboard.ipynb) |
