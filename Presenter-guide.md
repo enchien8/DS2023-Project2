@@ -1,6 +1,6 @@
 # Student Depression Analytics | Presenter guide
 
-**Opening question:** How do depression symptom scores vary across students, and what patterns do they show with anxiety, daytime sleepiness, and reported care?
+**Opening question:** How do reported depression symptoms vary across student groups within the sample set, and how does symptom severity relate to anxiety, daytime sleepiness, and reported depression diagnosis and treatment?
 
 **One sentence to remember:** In this sample, the median daytime sleepiness score was 4 points in the two lowest PHQ-9 bands and reached 10 points in the **Severe (15+)** band. Individual scores overlapped across groups.
 
@@ -39,7 +39,7 @@ Aim to finish the prepared material around **13:00**. Keep the remaining two min
 
 ### 3 · Four questions guide the exploration
 
-> The About page gives viewers three starting points: how scores are distributed, how depression and anxiety scores move together, and how typical sleepiness varies across depression score bands. Explore lets a viewer look more closely. They can compare symptom distributions across university years, look at anxiety and depression within a subgroup, compare sleepiness across depression score bands, and examine the share that reported diagnosis or treatment. Each control supports one of those questions. For example, a year filter is useful for checking the anxiety relationship within a year, while the year comparison itself needs to keep all four years visible.
+> The Overview starts with our research question and shows one sample-wide chart for each part of it. We compare PHQ-9 scores across university years, examine the relationship with anxiety scores, compare daytime sleepiness across PHQ-9 groups, and compare the shares reporting depression diagnosis and treatment. The data section explains the questionnaires and shows the overall PHQ-9 distribution. In Explore, we can filter to a subgroup or change how a chart displays the data. For example, a university year filter can focus the anxiety comparison on a single year.
 
 **Name the user task in plain language:** Compare groups, assess an association, compare distributions, or read proportions. Use the appropriate course terms if asked about the visual design.
 
@@ -108,9 +108,11 @@ Use these names for the measures. The named score groups are **None (0)**, **Min
 
 | Graph | Marks and channels | What to point out | Control or reading detail |
 |---|---|---|---|
-| About · PHQ-9 histogram | Bars at integer scores, with height giving student counts. Color highlights the 10+ range. | The most common score was 4. The threshold splits the distribution at 10. | Read counts from the vertical axis and the 24.8% from its printed summary. |
-| About · PHQ-9 and GAD-7 | A grid of score pairs, with color intensity showing count. | The higher PHQ-9 scores tend to occur at higher GAD-7 scores, with dispersion. | This view describes all 783 pairs. Read rho alongside the pattern. |
-| About · Epworth medians | One dot per band, with horizontal position giving the median and a label giving valid n. | The first two bands tie at 4 and the Severe (15+) band reaches 10. | Open Sleepiness to see the spread that the median summary leaves out. |
+| Overview · PHQ-9 by university year | Boxplots share a common depression symptom score scale. | The median was 7 in Years 1 and 2, 5 in Year 3, and 6 in Year 4. | Group distributions overlap. |
+| Overview · PHQ-9 and GAD-7 | A grid of score pairs, with color intensity showing count. | Higher PHQ-9 scores tend to occur at higher GAD-7 scores. | Read Spearman’s rho of 0.65 alongside the pattern across all 783 pairs. |
+| Overview · Epworth medians | Each dot gives the median, the line spans the middle half, and n counts paired scores. | The first two bands tie at 4 and the Severe (15+) band reaches 10. | The Sleepiness tab lets viewers switch to a boxplot or filter the sample. |
+| Overview · Reported diagnosis and treatment | Two point marks compare percentages on a common scale. | In the Severe (15+) group, 14 of 54 reported diagnosis and 12 of 54 reported treatment. | Each share uses the valid responses to that question. |
+| Overview · PHQ-9 histogram | Bars at integer scores, with height giving student counts. Color highlights the 10+ range. | The most common score was 4. The threshold splits the distribution at 10. | Read counts from the vertical axis and the 24.8% from its printed summary. |
 | Explore A · PHQ-9 by university year | Four distributions share one score scale. Boxes compare the center and middle half. | Years 1 and 2 both have median 7. Year 3 has median 5, with substantial overlap. | **Gender** changes the records. **Median and middle half** emphasizes the summary. The year filter pauses here. |
 | Explore B · Anxiety | Heatmap cells count repeated pairs. The alternate point view shows locations of individual score pairs. | Full sample ρ = 0.65. The demo selection gives ρ = 0.47. | **University year** and **Gender** change the records. Compare count legends when the scale changes. |
 | Explore C · Sleepiness | The bands are ordered by PHQ-9. Vertical position shows Epworth points. | Compare the location and overlap of the boxes and note the smaller extreme groups. | Both filters apply. Swap between the boxplot and **Median and middle half** depending on the comparison. |
